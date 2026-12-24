@@ -1,0 +1,232 @@
+{
+  "source": "English Wikipedia",
+  "license": "CC BY-SA 4.0",
+  "theme": "space missions",
+  "articles": [
+    {
+      "title": "Apollo 8",
+      "pageid": 663,
+      "revid": 1390675570,
+      "file": "apollo_8.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390675570",
+      "chars": 50031,
+      "sha256_16": "5ee10f8c9826bcca"
+    },
+    {
+      "title": "Apollo 11",
+      "pageid": 662,
+      "revid": 1391145865,
+      "file": "apollo_11.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391145865",
+      "chars": 81145,
+      "sha256_16": "b8415763a50a55e0"
+    },
+    {
+      "title": "Apollo 13",
+      "pageid": 1770,
+      "revid": 1391758333,
+      "file": "apollo_13.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391758333",
+      "chars": 57230,
+      "sha256_16": "3e9b59018d5158a1"
+    },
+    {
+      "title": "Apollo 17",
+      "pageid": 1971,
+      "revid": 1390081929,
+      "file": "apollo_17.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390081929",
+      "chars": 57724,
+      "sha256_16": "70064b463bd3a130"
+    },
+    {
+      "title": "Apollo–Soyuz",
+      "pageid": 331959,
+      "revid": 1392005472,
+      "file": "apollo_soyuz.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392005472",
+      "chars": 22596,
+      "sha256_16": "d078652705625d4c"
+    },
+    {
+      "title": "Sputnik 1",
+      "pageid": 28484,
+      "revid": 1388823180,
+      "file": "sputnik_1.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388823180",
+      "chars": 32674,
+      "sha256_16": "b4900a0854d957c3"
+    },
+    {
+      "title": "Vostok 1",
+      "pageid": 32363,
+      "revid": 1392006452,
+      "file": "vostok_1.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392006452",
+      "chars": 28261,
+      "sha256_16": "a1bca30f49e65d5b"
+    },
+    {
+      "title": "Voyager 1",
+      "pageid": 32781,
+      "revid": 1391898710,
+      "file": "voyager_1.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391898710",
+      "chars": 35080,
+      "sha256_16": "d1f4949fb77c0bb7"
+    },
+    {
+      "title": "Voyager 2",
+      "pageid": 32782,
+      "revid": 1388607717,
+      "file": "voyager_2.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388607717",
+      "chars": 24228,
+      "sha256_16": "9878512bb8a84ade"
+    },
+    {
+      "title": "Pioneer 10",
+      "pageid": 38198,
+      "revid": 1383786253,
+      "file": "pioneer_10.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383786253",
+      "chars": 23452,
+      "sha256_16": "29bf16f34b73c75c"
+    },
+    {
+      "title": "New Horizons",
+      "pageid": 390905,
+      "revid": 1392034974,
+      "file": "new_horizons.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392034974",
+      "chars": 69649,
+      "sha256_16": "e08b157c1b9949c3"
+    },
+    {
+      "title": "Hubble Space Telescope",
+      "pageid": 40203,
+      "revid": 1391473966,
+      "file": "hubble_space_telescope.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391473966",
+      "chars": 87110,
+      "sha256_16": "4b77138c74fff703"
+    },
+    {
+      "title": "James Webb Space Telescope",
+      "pageid": 434221,
+      "revid": 1390692397,
+      "file": "james_webb_space_telescope.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390692397",
+      "chars": 62603,
+      "sha256_16": "2ea7d978fc7661d9"
+    },
+    {
+      "title": "Cassini–Huygens",
+      "pageid": 67941,
+      "revid": 1388209805,
+      "file": "cassini_huygens.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388209805",
+      "chars": 47737,
+      "sha256_16": "0d4a622c57b51c65"
+    },
+    {
+      "title": "Juno (spacecraft)",
+      "pageid": 1978851,
+      "revid": 1391980003,
+      "file": "juno_spacecraft.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391980003",
+      "chars": 32000,
+      "sha256_16": "fefe10a4adb8d491"
+    },
+    {
+      "title": "Galileo (spacecraft)",
+      "pageid": 66515110,
+      "revid": 1390011994,
+      "file": "galileo_spacecraft.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390011994",
+      "chars": 23439,
+      "sha256_16": "d8c312cee2e8a174"
+    },
+    {
+      "title": "Rosetta (spacecraft)",
+      "pageid": 179100,
+      "revid": 1387228021,
+      "file": "rosetta_spacecraft.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387228021",
+      "chars": 38654,
+      "sha256_16": "87109557546400c8"
+    },
+    {
+      "title": "Hayabusa2",
+      "pageid": 10915042,
+      "revid": 1390645687,
+      "file": "hayabusa2.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390645687",
+      "chars": 22767,
+      "sha256_16": "6622ec7c3ce65a76"
+    },
+    {
+      "title": "Parker Solar Probe",
+      "pageid": 19522435,
+      "revid": 1389748616,
+      "file": "parker_solar_probe.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1389748616",
+      "chars": 23868,
+      "sha256_16": "e8ccc76a706bf729"
+    },
+    {
+      "title": "Curiosity (rover)",
+      "pageid": 36645032,
+      "revid": 1390387666,
+      "file": "curiosity_rover.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1390387666",
+      "chars": 34438,
+      "sha256_16": "ae70fecf73d85af8"
+    },
+    {
+      "title": "Perseverance (rover)",
+      "pageid": 63297153,
+      "revid": 1387930988,
+      "file": "perseverance_rover.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387930988",
+      "chars": 28024,
+      "sha256_16": "4afaa3e35a726e35"
+    },
+    {
+      "title": "Ingenuity (helicopter)",
+      "pageid": 56300556,
+      "revid": 1384520767,
+      "file": "ingenuity_helicopter.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384520767",
+      "chars": 33025,
+      "sha256_16": "e7fdaa9a93a7250c"
+    },
+    {
+      "title": "Viking 1",
+      "pageid": 82968,
+      "revid": 1385425768,
+      "file": "viking_1.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385425768",
+      "chars": 9953,
+      "sha256_16": "f880ea8477465ac8"
+    },
+    {
+      "title": "Chandrayaan-3",
+      "pageid": 62354823,
+      "revid": 1391264755,
+      "file": "chandrayaan_3.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1391264755",
+      "chars": 29938,
+      "sha256_16": "ed89f9d8ffafec37"
+    },
+    {
+      "title": "Mars Orbiter Mission",
+      "pageid": 36627950,
+      "revid": 1388892117,
+      "file": "mars_orbiter_mission.txt",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388892117",
+      "chars": 32689,
+      "sha256_16": "f5e7edb965a248a6"
+    }
+  ]
+}

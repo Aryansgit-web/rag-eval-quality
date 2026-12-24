@@ -1,0 +1,12 @@
+# secrets
+.env
+# caches and outputs (re-creatable)
+.cache/
+results/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# downloaded article text is re-creatable from the pinned manifest; keep manifest.json
+data/corpus/*.txt

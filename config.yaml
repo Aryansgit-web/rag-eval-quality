@@ -1,0 +1,68 @@
+# RAG answer-quality eval: all knobs live here. CLI flags can override the LLMs and embedder.
+seed: 42
+
+paths:
+  corpus_dir: data/corpus
+  questions: data/questions.jsonl
+  cache_dir: .cache          # embeddings (.npy) + LLM responses (sqlite); safe to delete
+  results_dir: results
+
+embedding:
+  # Small (47M params), runs fine on CPU, and accepts long inputs (8k tokens), so 1024-token chunks
+  # are NOT silently truncated. Lighter/older alternative: BAAI/bge-small-en-v1.5 (512 max tokens:
+  # 1024-token chunks would be cut, which the results table reports as "% truncated").
+  model: ibm-granite/granite-embedding-small-english-r2
+  query_prefix: ""           # some models want e.g. "query: " / "passage: "
+  doc_prefix: ""
+  max_seq_length: 2048       # well above the largest chunk + title
+  batch_size: 16
+  device: cpu                # cuda / mps if you have a GPU
+
+retrieval:
+  chunk_sizes: [256, 512, 1024]   # tokens of the embedder's tokenizer
+  overlaps: [0.0, 0.125]          # fraction of chunk size (0.125 => 32 / 64 / 128 tokens)
+  top_ks: [1, 3, 5, 10]
+  prepend_title: true             # embed "Article title\nchunk text"
+
+evidence:
+  fuzzy_threshold: 90   # rapidfuzz partial_ratio fallback when the exact span isn't found
+  min_coverage: 0.5     # chunk must cover >= 50% of a gold span to count as relevant
+
+generation:
+  # LLM answering + judging is the slow part, so it runs on a subset of the retrieval grid.
+  # Use `configs: all` to answer every retrieval config.
+  configs:
+    - {chunk_size: 256,  overlap: 0.125, top_k: 5}
+    - {chunk_size: 512,  overlap: 0.125, top_k: 5}
+    - {chunk_size: 1024, overlap: 0.125, top_k: 5}
+    - {chunk_size: 512,  overlap: 0.125, top_k: 3}
+    - {chunk_size: 512,  overlap: 0.125, top_k: 10}
+
+llm:
+  # Default is fully cloud-based (free keys in .env) because 7-8B local models are too slow on an
+  # 8 GB laptop without a usable GPU. Backends: groq, gemini, ollama (local),
+  # openai_compatible (OpenRouter free models, LM Studio...), mock (tests).
+  # The judge MUST be a different model from the answerer.
+  # Free-tier model IDs and limits change often: check with `python -m rageval models groq|gemini`.
+  answerer:
+    backend: groq
+    model: openai/gpt-oss-120b
+    temperature: 0.0
+    max_tokens: 1024              # includes the model's hidden reasoning tokens
+    requests_per_minute: 10       # stay under the free-tier RPM; 429s are also retried automatically
+    extra:
+      params: {reasoning_effort: low}
+  judge:
+    backend: gemini
+    model: gemini-flash-latest
+    temperature: 0.0
+    max_tokens: 4096
+    requests_per_minute: 8
+  allow_same_judge: false
+
+# Optional local alternative (needs ~8 GB free RAM per 7-8B model, or a GPU; slow on CPU):
+#   ollama pull qwen2.5:7b && ollama pull llama3.1:8b
+#   python -m rageval sweep --answerer ollama:qwen2.5:7b --judge ollama:llama3.1:8b
+# For Ollama, Ollama's default context is too small for 10 x 1024-token chunks; set
+#   extra: {num_ctx: 16384}   under that model in llm.answerer / llm.judge.
+# On 8 GB RAM, a 3B local answerer is the realistic option: --answerer ollama:qwen2.5:3b

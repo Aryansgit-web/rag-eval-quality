@@ -1,0 +1,15 @@
+# Python 3.11-3.13. All free/open-source. Pinned for reproducibility (tested 2026-12-17).
+# Tip (no GPU needed): install torch first from the CPU index to avoid multi-GB CUDA wheels:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+sentence-transformers==6.3.0
+transformers==5.27.1
+faiss-cpu==1.16.1
+numpy==2.4.6
+requests==2.34.2
+beautifulsoup4==4.15.0
+PyYAML==6.0.5
+rapidfuzz==4.0.0
+python-dotenv==1.2.4
+tqdm==4.70.2
+pytest==9.2.0

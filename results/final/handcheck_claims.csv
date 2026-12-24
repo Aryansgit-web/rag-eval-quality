@@ -1,0 +1,831 @@
+config,id,question,answer,claim,judge_label,judge_reason,context,human_label,human_notes
+256/0.125/5,s11,What optical flaw did the Hubble Space Telescope's main mirror have after launch?,"The primary mirror suffered severe spherical aberration because its outer perimeter was polished too flat (about 2200 nm off), giving the mirror the wrong shape and causing light from the edge to focus at a different point than light from the center【5】.",The primary mirror suffered severe spherical aberration.,True,introducing severe spherical aberration,"[1] Hubble Space Telescope
+ outer perimeter was too flat by about 2200 nanometers (about 1⁄450 mm or 1⁄11000 inch). This difference was catastrophic, introducing severe spherical aberration, a flaw in which light reflecting off the edge of a mirror focuses on a different point from the light reflecting off its center.
+The effect of the mirror flaw on scientific observations depended on the particular observation. The core of the aberrated PSF was sharp enough to permit high-resolution observations of bright objects, and spectroscopy of point sources was affected only through a sensitivity loss; however, the loss of light to the large, out-of-focus halo severely reduced the usefulness of the telescope for faint objects or high-contrast imaging. This meant nearly all the cosmological programs were essentially impossible, since they required observation of exceptionally faint objects. This led politicians to question NASA's competence, scientists to rue the cost which could have gone to more productive endeavors, and comedians to make jokes about NASA and the telescope. In the 1991 comedy The Naked Gun 2½: The Smell of Fear, in a scene where historical disasters are displayed, Hubble is pictured with the Titanic and the Hindenburg. Nonetheless, during the first three years of the Hubble mission, before the optical corrections, the telescope carried
+
+[2] Hubble Space Telescope
+ Hubble is pictured with the Titanic and the Hindenburg. Nonetheless, during the first three years of the Hubble mission, before the optical corrections, the telescope carried out a large number of productive observations of less demanding targets. The error was well characterized and stable, enabling astronomers to partially compensate for the defective mirror by using sophisticated image processing techniques such as deconvolution.
+
+## Origin of the problem
+
+A commission headed by Lew Allen, director of the Jet Propulsion Laboratory, was established to determine how the error could have arisen. The Allen Commission found that a reflective null corrector, a testing device used to achieve a properly shaped non-spherical mirror, had been incorrectly assembled. (One lens was out of position by 1.3 mm (0.051 in).) During the initial grinding and polishing of the mirror, Perkin-Elmer analyzed its surface with two conventional refractive null correctors. However, for the final manufacturing step (figuring), they switched to the custom-built reflective null corrector, designed explicitly to meet very strict tolerances. The incorrect assembly of this device resulted in the mirror being ground very precisely but to the wrong shape. During fabrication, a few tests using conventional null correctors correctly reported spherical aberration. But these results
+
+[3] Hubble Space Telescope
+ the mirror being ground very precisely but to the wrong shape. During fabrication, a few tests using conventional null correctors correctly reported spherical aberration. But these results were dismissed, thus missing the opportunity to catch the error, because the reflective null corrector was considered more accurate.
+The commission blamed the failings primarily on Perkin-Elmer. Relations between NASA and the optics company had been severely strained during the telescope construction, due to frequent schedule slippage and cost overruns. NASA found that Perkin-Elmer did not review or supervise the mirror construction adequately, did not assign its best optical scientists to the project (as it had for the prototype), and in particular did not involve the optical designers in the construction and verification of the mirror. While the commission heavily criticized Perkin-Elmer for these managerial failings, NASA was also criticized for not picking up on the quality control shortcomings, such as relying totally on test results from a single instrument.
+
+## Design of a solution
+
+Many feared that Hubble would be abandoned. Dr. Charles Pellerin, director of Astrophysics division, gathered a team of experts to figure out a solution for the problem. Working with his budget analyst, Pellerin reprioritized or cancelled division activities
+
+[4] Hubble Space Telescope
+, gathered a team of experts to figure out a solution for the problem. Working with his budget analyst, Pellerin reprioritized or cancelled division activities to allocate $60 million for the repair mission. He publicly committed to repairing Hubble by 1994. The design of the telescope had always incorporated servicing missions, and astronomers immediately began to seek potential solutions to the problem that could be applied at the first servicing mission, scheduled for 1993. While Kodak had ground a back-up mirror for Hubble, it would have been impossible to replace the mirror in orbit, and too expensive and time-consuming to bring the telescope back to Earth for a refit. Instead, the fact that the mirror had been ground so precisely to the wrong shape led to the design of new optical components with exactly the same error but in the opposite sense, to be added to the telescope at the servicing mission, effectively acting as ""spectacles"" to correct the spherical aberration.
+The first step was a precise characterization of the error in the main mirror. Working backwards from images of point sources, astronomers determined that the conic constant of the mirror as built was −1.01390±0.0002, instead of the intended −1.00230. The same number
+
+[5] Hubble Space Telescope
+ the Smithsonian National Air and Space Museum. The FOC is in the Dornier museum, Germany. The HSP is in the Space Place at the University of Wisconsin–Madison. The first WFPC was dismantled, and some components were then re-used in WFC3.
+
+## Flawed mirror
+
+Within weeks of the launch of the telescope, the returned images indicated a serious problem with the optical system. Although the first images appeared to be sharper than those of ground-based telescopes, Hubble failed to achieve a final sharp focus and the best image quality obtained was drastically lower than expected. Images of point sources spread out over a radius of more than one arcsecond, instead of having a point spread function (PSF) concentrated within a circle 0.1 arcseconds (485 nrad) in diameter, as had been specified in the design criteria.
+Analysis of the flawed images revealed that the primary mirror had been polished to the wrong shape. Although it was believed to be one of the most precisely figured optical mirrors ever made, smooth to about 10 nanometers, the outer perimeter was too flat by about 2200 nanometers (about 1⁄450 mm or 1⁄11000 inch). This difference was catastrophic, introducing severe spherical",y,
+256/0.125/5,m02,"The helicopter that made the first powered flight on another planet was carried by which rover, and in which crater did that rover land?","The helicopter Ingenuity, which performed the first powered flight on another planet, was carried by the Perseverance rover, which landed in Jezero Crater【2】【3】",Ingenuity was carried by the Perseverance rover.,False,The context does not state that Ingenuity was carried by the Perseverance rover.,"[1] Curiosity (rover)
+ not allowing ""JPL"" to be imprinted to the wheels as text. The rover is capable of climbing sand dunes with slopes up to 12.5°. Based on the center of mass, the vehicle can withstand a tilt of at least 50° in any direction without overturning, but automatic sensors limit the rover from exceeding 30° tilts. After six years of use, the wheels are visibly worn with punctures and tears.
+
+## Landing
+
+Curiosity landed in Quad 51 (nicknamed Yellowknife) of Aeolis Palus in the crater Gale. The landing site coordinates are: 4°35′22″S 137°26′30″E﻿ / ﻿4.5895°S 137.4417°E﻿ / -4.5895; 137.4417. The location was named Bradbury Landing on August 22, 2012, in honor of science fiction author Ray Bradbury. Gale, an estimated 3.5 to 3.8 billion-year-old impact crater, is hypothesized to have first been gradually filled in by sediments; first water-deposited, and then wind-deposited, possibly until it was completely covered. Wind erosion then scoured out
+
+[2] Perseverance (rover)
+ with Earth via a base station onboard Perseverance. Its pre-launch experimental test plan was three flights in 45 days, but it far exceeded expectations and made 72 flights in nearly three years. After its first few flights, it made incrementally more ambitious ones, several of which were recorded by Perseverance's cameras. The first flight was April 19, 2021, at 07:15 UTC, with confirmation from data reception at 10:15 UTC. It was the first powered flight by any aircraft on another planet. On January 18, 2024 (UTC), it made its 72nd and final flight, suffering the loss of a rotor blade (imaged, by Perseverance, lying on the sand roughly 15 m (49 ft) distant from the upright body of Ingenuity), causing NASA to retire it.
+
+## Name
+
+Associate Administrator of NASA's Science Mission Directorate Thomas Zurbuchen selected the name Perseverance following a nationwide K-12 student ""name the rover"" contest that attracted more than 28,000 proposals. A seventh-grade student, Alexander Mather from Lake Braddock Secondary School in Burke, Virginia, submitted the winning entry at the Jet Propulsion Laboratory. In addition to the honor of naming the ro
+
+[3] Perseverance (rover)
+ a landing ellipse devoid of hazards.
+The landing occurred in the late afternoon, with the first images taken at 15:53:58 on the mission clock (local mean solar time). The landing took place shortly after Mars passed through its northern vernal equinox (Ls = 5.2°), at the start of the astronomical spring, the equivalent of the end of March on Earth.
+The parachute descent of the Perseverance rover was photographed by the HiRISE high-resolution camera on the Mars Reconnaissance Orbiter (MRO).
+Jezero Crater is a paleolake basin. It was selected as the landing site for this mission in part because paleolake basins tend to contain perchlorates. Astrobiologist Dr. Kennda Lynch's work in analog environments on Earth suggests that the composition of the crater, including the bottomset deposits accumulated from three different sources in the area, is a likely place to discover evidence of perchlorate-reducing microbes, if such bacteria are living or were formerly living on Mars.
+A few days after landing, Perseverance released the first audio recorded on the surface of Mars, capturing the sound of Martian wind.
+During its travels on Mars
+
+[4] Curiosity (rover)
+ Curiosity, on the other hand, was active when it touched down on the surface of Mars, employing the rover suspension system for the final set-down.
+Curiosity transformed from its stowed flight configuration to a landing configuration while the MSL spacecraft simultaneously lowered it beneath the spacecraft descent stage with a 20 m (66 ft) tether from the ""sky crane"" system to a soft landing – wheels down – on the surface of Mars. After the rover touched down it waited two seconds to confirm that it was on solid ground then fired several pyrotechnic fasteners activating cable cutters on the bridle to free itself from the spacecraft descent stage. The descent stage then flew away to a crash landing, and the rover prepared itself to begin the science portion of the mission.
+
+## Travel status
+
+As of August 16, 2024, the rover had driven 35.5 km (22.1 mi) from its landing site. As of December 18, 2026 it has driven 36.86 km (22.90 mi) from its landing site over 5107 sols (Martian days), and as of January 2025, its elevation had changed over 740 m (2,430 ft) upward.
+
+
+
+[5] Perseverance (rover)
+) southeast of the center of its 7.7 km × 6.6 km (4.8 mi × 4.1 mi) wide landing ellipse. It came down pointed almost directly to the southeast, with the RTG on the back of the vehicle pointing northwest. The descent stage (""sky crane""), parachute and heat shield all came to rest within 1.5 km of the rover (see satellite image). Having come within five meters (16 ft) of its target, the landing was more accurate than any previous Mars landing; a feat enabled by the experience gained from Curiosity's landing and the use of new steering technology.
+One such new technology is Terrain Relative Navigation (TRN), a technique in which the rover compares images of the surface taken during its descent with reference maps, allowing it to make last minute adjustments to its course. The rover also uses the images to select a safe landing site at the last minute, allowing it to land in relatively unhazardous terrain. This enables it to land much closer to its science objectives than previous missions, which all had to use a landing ellipse devoid of hazards.
+The landing occurred in the late afternoon, with the first images taken at 15:53:58 on the mission clock",y,
+256/0.125/5,s21,Where on Mars did the Curiosity rover land?,Curiosity landed at Bradbury Landing on Aeolis Palus inside Gale crater (coordinates 4°35′22″S 137°26′30″E) on Mars【3】【5】.,Gale crater is on Mars.,True,Curiosity is a Mars rover that is exploring Gale crater...,"[1] Curiosity (rover)
+ Curiosity, on the other hand, was active when it touched down on the surface of Mars, employing the rover suspension system for the final set-down.
+Curiosity transformed from its stowed flight configuration to a landing configuration while the MSL spacecraft simultaneously lowered it beneath the spacecraft descent stage with a 20 m (66 ft) tether from the ""sky crane"" system to a soft landing – wheels down – on the surface of Mars. After the rover touched down it waited two seconds to confirm that it was on solid ground then fired several pyrotechnic fasteners activating cable cutters on the bridle to free itself from the spacecraft descent stage. The descent stage then flew away to a crash landing, and the rover prepared itself to begin the science portion of the mission.
+
+## Travel status
+
+As of August 16, 2024, the rover had driven 35.5 km (22.1 mi) from its landing site. As of December 18, 2026 it has driven 36.86 km (22.90 mi) from its landing site over 5107 sols (Martian days), and as of January 2025, its elevation had changed over 740 m (2,430 ft) upward.
+
+
+
+[2] Curiosity (rover)
+ by sediments; first water-deposited, and then wind-deposited, possibly until it was completely covered. Wind erosion then scoured out the sediments, leaving an isolated 5.5 km (3.4 mi) mountain, Aeolis Mons (""Mount Sharp""), at the center of the 154 km (96 mi) wide crater. Thus, it is believed that the rover may have the opportunity to study two billion years of Martian history in the sediments exposed in the mountain. Additionally, its landing site is near an alluvial fan, which is hypothesized to be the result of a flow of ground water, either before the deposition of the eroded sediments or else in relatively recent geologic history.
+According to NASA, an estimated 20,000 to 40,000 heat-resistant bacterial spores were on Curiosity at launch, and as many as 1,000 times that number may not have been counted.
+
+## Rover's landing system
+
+Previous NASA Mars rovers became active only after the successful entry, descent and landing on the Martian surface. Curiosity, on the other hand, was active when it touched down on the surface of Mars, employing the rover suspension system for the final set-down
+
+[3] Curiosity (rover)
+ not allowing ""JPL"" to be imprinted to the wheels as text. The rover is capable of climbing sand dunes with slopes up to 12.5°. Based on the center of mass, the vehicle can withstand a tilt of at least 50° in any direction without overturning, but automatic sensors limit the rover from exceeding 30° tilts. After six years of use, the wheels are visibly worn with punctures and tears.
+
+## Landing
+
+Curiosity landed in Quad 51 (nicknamed Yellowknife) of Aeolis Palus in the crater Gale. The landing site coordinates are: 4°35′22″S 137°26′30″E﻿ / ﻿4.5895°S 137.4417°E﻿ / -4.5895; 137.4417. The location was named Bradbury Landing on August 22, 2012, in honor of science fiction author Ray Bradbury. Gale, an estimated 3.5 to 3.8 billion-year-old impact crater, is hypothesized to have first been gradually filled in by sediments; first water-deposited, and then wind-deposited, possibly until it was completely covered. Wind erosion then scoured out
+
+[4] Perseverance (rover)
+) southeast of the center of its 7.7 km × 6.6 km (4.8 mi × 4.1 mi) wide landing ellipse. It came down pointed almost directly to the southeast, with the RTG on the back of the vehicle pointing northwest. The descent stage (""sky crane""), parachute and heat shield all came to rest within 1.5 km of the rover (see satellite image). Having come within five meters (16 ft) of its target, the landing was more accurate than any previous Mars landing; a feat enabled by the experience gained from Curiosity's landing and the use of new steering technology.
+One such new technology is Terrain Relative Navigation (TRN), a technique in which the rover compares images of the surface taken during its descent with reference maps, allowing it to make last minute adjustments to its course. The rover also uses the images to select a safe landing site at the last minute, allowing it to land in relatively unhazardous terrain. This enables it to land much closer to its science objectives than previous missions, which all had to use a landing ellipse devoid of hazards.
+The landing occurred in the late afternoon, with the first images taken at 15:53:58 on the mission clock
+
+[5] Curiosity (rover)
+Curiosity is a Mars rover that is exploring Gale crater and Mount Sharp on Mars as part of NASA's Mars Science Laboratory (MSL) mission. Launched in 2011 and landed the following year, the car-sized rover continues to operate more than a decade after its original two-year mission.
+Curiosity was launched from Cape Canaveral, Florida, on November 26, 2011, at 15:02:00 UTC and landed on Aeolis Palus inside Gale crater on Mars on August 6, 2012, 05:17:57 UTC. The Bradbury Landing site was less than 2.4 km (1.5 mi) from the center of the rover's touchdown target after a 560 million km (350 million mi) journey.
+Mission goals include an investigation of the Martian climate and geology, an assessment of whether the selected field site inside Gale has ever offered environmental conditions favorable for microbial life (including investigation of the role of water), and planetary habitability studies in preparation for human exploration.
+In December 2012, Curiosity's two-year mission was extended indefinitely. On August 6, 2022, a detailed overview of accomplishments by the Curiosity rover for the last ten years was reported. The",y,
+256/0.125/5,m04,"Which Voyager probe was launched first, and by how many days?","Voyager 2 was launched first; it lifted off on 20 August 1977, while Voyager 1 launched on 5 September 1977, a difference of 16 days【1†L1-L3】【2†L1-L4】.",Voyager 2 lifted off on 20 August 1977.,True,"Voyager 2 probe was launched on August 20, 1977","[1] Voyager 1
+Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program, to study the outer Solar System and the interstellar space beyond the Sun's heliosphere. At a distance of 173.02 AU (25.9 billion km; 16.1 billion mi) as of November 2026, it is the most distant human-made object from Earth.
+It was launched 16 days after its twin, Voyager 2. It communicates through the NASA Deep Space Network (DSN) to receive routine commands and to transmit data to Earth. Real-time distance and velocity data are provided by NASA and JPL.
+The probe made flybys of Jupiter, Saturn, and Saturn's largest moon, Titan. NASA had a choice of either conducting a Pluto or Titan flyby. Exploration of Titan took priority because it was known to have a substantial atmosphere. Voyager 1 studied the weather, magnetic fields, and rings of the two gas giants and was the first probe to provide detailed images of their moons.
+As part of the Voyager program and like its sister craft Voyager 2, the spacecraft's extended mission is to locate and study the regions and boundaries of the outer heliosphere and to begin
+
+[2] Voyager 1
+ the craft. As of November 14th, no scientific or engineering data is being transmitted, and only an empty ""carrier signal"" is being transmitted.
+
+## Mission profile
+
+## Timeline of travel
+
+## Launch and trajectory
+
+The Voyager 1 probe was launched on September 5, 1977, from Launch Complex 41 at the Cape Canaveral Air Force Station, aboard a Titan IIIE launch vehicle. The Voyager 2 probe had been launched two weeks earlier, on August 20, 1977. Voyager 1 reached both Jupiter and Saturn sooner, following a shorter trajectory.
+Voyager 1's launch almost failed because Titan's LR-91 second stage shut down prematurely, leaving 1,200 pounds (540 kg) of propellant unburned. Recognizing the deficiency, the Centaur stage's onboard computers ordered a burn far longer than planned to compensate. Centaur extended its own burn and was able to give Voyager 1 the additional velocity it needed.
+At cutoff, the Centaur was only 3.4 seconds from propellant exhaustion. If the same failure had occurred during Voyager 2's launch a few weeks earlier, the Centaur would have run out of propellant before the probe reached the correct trajectory. Jupiter was in a
+
+[3] Voyager 2
+ to last until 2034.
+
+## Scientific instruments
+
+## Mission profile
+
+## Launch and trajectory
+
+The Voyager 2 probe was launched on August 20, 1977, by NASA from Space Launch Complex 41 at Cape Canaveral, Florida, aboard a Titan IIIE/Centaur launch vehicle. Two weeks later, the twin Voyager 1 probe was launched on September 5, 1977. However, Voyager 1 reached both Jupiter and Saturn sooner, as Voyager 2 had been launched into a longer, more circular trajectory.
+Voyager 1's initial orbit had an aphelion of 8.9 AU (830 million mi; 1.33 billion km), just a little short of Saturn's orbit of 9.5 AU (880 million mi; 1.42 billion km). Whereas, Voyager 2's initial orbit had an aphelion of 6.2 AU (580 million mi; 930 million km), well short of Saturn's orbit.
+In April 1978, no commands were transmitted to Voyager 2 for a period of time, causing the spacecraft to switch from its primary radio receiver to its backup receiver. Sometime afterwards, the primary receiver failed altogether. The backup receiver was functional, but a failed capacitor in the receiver meant that
+
+[4] Voyager 2
+Voyager 2 is a space probe launched by NASA on August 20, 1977, as a part of the Voyager program. It was launched on a trajectory towards the gas giants (Jupiter and Saturn) and enabled further encounters with the ice giants (Uranus and Neptune). The only spacecraft to have visited either of the ice giant planets, it was the third of five spacecraft to achieve Solar escape velocity, which allowed it to leave the Solar System. Launched 16 days before its twin Voyager 1, the primary mission of the spacecraft was to study the outer planets and its extended mission is to study interstellar space beyond the Sun's heliosphere.
+Voyager 2 successfully fulfilled its primary mission of visiting the Jovian system in 1979, the Saturnian system in 1981, Uranian system in 1986, and the Neptunian system in 1989. The spacecraft is now in its extended mission of studying the interstellar medium. It is at a distance of 143.05 AU (21.4 billion km; 13.3 billion mi) from Earth as of February 2026.
+The probe entered the interstellar medium on November 5, 2018, at a distance of 119.7 AU (11.1 billion mi; 17.9 billion km
+
+[5] Voyager 1
+ to return engineering data until 2036.
+
+## Contents
+
+- 1 Mission background 1.1 Spacecraft components 1.1.1 Communication system 1.1.2 Power 1.1.3 Computers 1.1.4 Scientific instruments
+- 2 Mission profile 2.1 Timeline of travel 2.2 Launch and trajectory 2.3 Flyby of Jupiter 2.4 Flyby of Saturn 2.5 Exit from the heliosphere 2.5.1 Termination shock 2.5.2 Heliosheath 2.5.3 Heliopause 2.6 Interstellar medium
+- 3 Future of the probe 3.1 Remaining lifespan 3.2 Concerns with the orientation thrusters 3.3 Communication issues 3.4 Far future
+- 4 Golden record
+- 5 See also
+- 6 References
+- 7 External links
+
+## Mission background
+
+A 1960s proposal for a Grand Tour to study the outer planets led NASA to begin work on a mission during the early 1970s. Initially, Voyager 1 was planned as Mariner 11 of the Mariner program. Due to budget cuts, the mission was reduced to a flyby of Jupiter and Saturn and renamed the Mariner Jupiter-Saturn probes. The",y,
+256/0.125/5,s19,Why was the Galileo spacecraft deliberately crashed into Jupiter?,The Galileo spacecraft was deliberately crashed into Jupiter to avoid contaminating Jupiter’s moons—especially Europa—with any Earth microbes that might have survived on the probe. [1][2],The Earth microbes might have survived on the probe.,False,The context does not mention Earth microbes surviving on the probe.,"[1] Galileo (spacecraft)
+05 volts.
+
+## Scientific instruments
+
+The probe included seven instruments for taking data on its plunge into Jupiter:
+In addition, the probe's heat shield contained instrumentation to measure ablation during descent.
+
+## Termination
+
+Lacking the fuel to escape Jupiter's gravity well, at the end of Galileo's life, the main spacecraft was deliberately crashed into Jupiter on September 21, 2003, to prevent forward contamination of possible life of Jupiter's moon Europa.
+
+## Names
+
+The Galileo Probe had COSPAR ID 1989-084E while the orbiter had id 1989-084B. Names for the spacecraft include Galileo Probe or Jupiter Entry Probe abbreviated JEP. The related COSPAR IDs of the Galileo mission were:
+- 1989-084A STS 34
+- 1989-084B Galileo
+- 1989-084C IUS (Orbus 21)
+- 1989-084D IUS (Orbus 6E)
+- 1989-084E Galileo Probe
+
+
+[2] Galileo (spacecraft)
+ by maintaining a fixed orientation with reference to the Sun and a star. Galileo did both. One section of the spacecraft rotated at three revolutions per minute, keeping Galileo stable and holding six instruments that gathered data from many different directions, including the fields and particles instruments.
+Galileo was intentionally destroyed in Jupiter's atmosphere on September 21, 2003, to prevent it from contaminating any of Jupiter's moons. The next orbiter to be sent to Jupiter was Juno, which arrived on July 5, 2016.
+
+## Contents
+
+- 1 Development
+- 2 Command and Data Handling (CDH)
+- 3 Propulsion
+- 4 Electrical power
+- 5 Telecommunications
+- 6 Instruments 6.1 Despun section 6.1.1 Solid-state imager (SSI) 6.1.2 Near-infrared mapping spectrometer (NIMS) 6.1.3 Ultraviolet spectrometer / extreme ultraviolet spectrometer (UVS/EUV) 6.1.4 Photopolarimeter–radiometer (PPR) 6.2 Spun section 6.2.1 Dust-detector subsystem (DDS) 6.2.2 Energetic-particles detector (EPD) 6.
+
+[3] Galileo (spacecraft)
+ in Florida. Due to the Space Shuttle Challenger disaster, the May launch date could not be met, and the mission was rescheduled to October 12, 1989. The Galileo spacecraft would be launched by the STS-34 mission in the Space Shuttle Atlantis. As the launch date of Galileo neared, anti-nuclear groups, concerned over what they perceived as an unacceptable risk to the public's safety from the plutonium in the Galileo's radioisotope thermoelectric generators (RTGs) and General Purpose Heat Source (GPHS) modules, sought a court injunction prohibiting Galileo's launch. RTGs were necessary for deep space probes because they had to fly distances from the Sun that made the use of solar energy impractical.
+The launch was delayed twice more: by a faulty main engine controller that forced a postponement to October 17, and then by inclement weather, which necessitated a postponement to the following day, but this was not a concern since the launch window extended until November 21. Atlantis finally lifted off at 16:53:40 UTC on October 18, and went into a 343-kilometer (213 mi) orbit. Galileo was successfully deployed at 00:15 UTC on October 19.
+
+[4] Galileo (spacecraft)
+ the orbiter and probe together had a mass of 2,562 kg (5,648 lb) and stood 6.15 m (20.2 ft) tall. Spacecraft are normally stabilized either by spinning around a fixed axis or by maintaining a fixed orientation with reference the Sun and a star; Galileo did both. One section of the spacecraft rotated at 3 revolutions per minute, keeping Galileo stable and holding six instruments that gathered data from many different directions, including the fields and particles instruments. Back on the ground, the mission operations team used software containing 650,000 lines of code in the orbit sequence design process; 1,615,000 lines in the telemetry interpretation; and 550,000 lines of code in navigation. All of the spacecraft components and spare parts received a minimum of 2,000 hours of testing. The spacecraft was designed to last for at least five years—long enough to reach Jupiter and perform its mission.
+On December 19, 1985, it departed the JPL in Pasadena, California, on the first leg of its journey, a road trip to the Kennedy Space Center in Florida. Due to the Space Shuttle Challenger disaster, the May launch date could not be met, and the mission was rescheduled to October
+
+[5] Galileo (spacecraft)
+ under the conditions found on Jupiter would not be available until 1980. NASA management designated the Jet Propulsion Laboratory (JPL) as the lead center for the Jupiter Orbiter Probe (JOP) project. The JOP would be the fifth spacecraft to visit Jupiter, but the first to orbit it, and the probe would be the first to enter its atmosphere.
+An important decision made at this time was to use a Mariner program spacecraft like that used for Voyager for the Jupiter orbiter, rather than a Pioneer. Pioneer was stabilized by spinning the spacecraft at 60 rpm, which gave a 360-degree view of the surroundings, and did not require an attitude control system. In contrast, Mariner had an attitude control system with three gyroscopes and two sets of six nitrogen jet thrusters. Attitude was determined with reference to the Sun and Canopus, which were monitored with two primary and four secondary sensors. There was also an inertial reference unit and an accelerometer. This allowed it to take high-resolution images, but the functionality came at a cost of increased weight. A Mariner weighed 722 kilograms (1,592 lb) compared to just 146 kilograms (322 lb) for a Pioneer.
+John R. Casani,",y,
+256/0.125/5,s18,On what date did Juno enter orbit around Jupiter?,Juno entered orbit around Jupiter on July 5 2016 (at 03:53 UTC)【1】.,"Juno entered orbit around Jupiter on July 5, 2016.",True,"The spacecraft successfully entered Jovian orbit on July 5, 2016","[1] Juno (spacecraft)
+ team to test some instruments and practice certain procedures before the arrival at Jupiter.
+
+## Insertion into Jovian orbit
+
+Jupiter's gravity accelerated the approaching spacecraft to around 210,000 km/h (130,000 mph). On July 5, 2016, between 03:18 and 03:53 UTC Earth-received time, an insertion burn lasting 2,102 seconds decelerated Juno by 542 m/s (1,780 ft/s) and changed its trajectory from a hyperbolic flyby to an elliptical polar orbit with a period of about 53.5 days. The spacecraft successfully entered Jovian orbit on July 5, 2016, at 03:53 UTC.
+
+## Orbit and environment
+
+Juno's highly elliptical initial polar orbit takes it within 4,200 km (2,600 mi) of the planet and out to 8.1×10^6 km (5.0×10^6 mi), far beyond Callisto's orbit. An eccentricity-reducing burn, called the Period Reduction Maneuver, was planned that would drop the probe into a much shorter 14-day science orbit. Originally, Juno was expected to complete 37 orbits over 20 months before the end of its mission. Due to
+
+[2] Juno (spacecraft)
+ to allow capture. It was expected to make three 53-day orbits before performing another burn on December 11, 2016, that would bring it into a 14-day polar orbit called the Science Orbit. Because of a suspected problem in Juno's main engine, the burn scheduled on December 11, 2016, was cancelled and Juno remained in its 53-day orbit until the first Ganymede encounter of its Extended Mission. This extended mission began with a flyby of Ganymede on June 7, 2021. Subsequent flybys of Europa and then Io decreased the orbital period to 33 days by February 2024.
+During the science mission, infrared and microwave instruments will measure the thermal radiation emanating from deep within Jupiter's atmosphere. These observations will complement previous studies of its composition by assessing the abundance and distribution of water, and therefore oxygen. This data will provide insight into Jupiter's origins. Juno will also investigate the convection that drives natural circulation patterns in Jupiter's atmosphere. Other instruments aboard Juno will gather data about its gravitational field and polar magnetosphere. The Juno mission was planned to conclude in February 2018 after completing 37 orbits of Jupiter, but now has been commissioned through 2025 to do a further 42 additional orbits of Jupiter as well as close flybys of
+
+[3] Juno (spacecraft)
+ dropped below predetermined limits, the payload fairing that protected Juno during launch and transit through the thickest part of the atmosphere separated, about 3 minutes 24 seconds into the flight. The Atlas V main engine cut off 4 minutes 26 seconds after liftoff. Sixteen seconds later, the Centaur second stage ignited, and it burned for about 6 minutes, putting the satellite into an initial parking orbit. The vehicle coasted for about 30 minutes, and then the Centaur was reignited for a second firing of 9 minutes, placing the spacecraft on an Earth escape trajectory in a heliocentric orbit.
+Prior to separation, the Centaur stage used onboard reaction engines to spin Juno up to 1.4 r.p.m. About 54 minutes after launch, the spacecraft separated from the Centaur and began to extend its solar panels. Following the full deployment and locking of the solar panels, Juno's batteries began to recharge. Deployment of the solar panels reduced Juno's spin rate by two-thirds. The probe is spun to ensure stability during the voyage and so that all instruments on the probe are able to observe Jupiter.
+The voyage to Jupiter took five years, and included two orbital maneuvers in August and September 2012 and a flyby
+
+[4] Juno (spacecraft)
+ was strong in the years prior to this, but there had not been any approved missions. The Discovery Program had passed over the somewhat similar but more limited Interior Structure and Internal Dynamical Evolution of Jupiter (INSIDE Jupiter) proposal, and the turn-of-the-century era Europa Orbiter was canceled in 2002. The flagship-level Europa Jupiter System Mission was in the works in the early 2000s, but funding issues resulted in it evolving into ESA's Jupiter Icy Moons Explorer.
+Juno completed a five-year cruise to Jupiter, arriving on July 5, 2016. The spacecraft traveled a total distance of roughly 2.8×10^9 km (19 AU; 1.7×10^9 mi) to reach Jupiter. The spacecraft was designed to orbit Jupiter 37 times over the course of its mission. This was originally planned to take 20 months.
+Juno's trajectory used a gravity assist speed boost from Earth, accomplished by an Earth flyby in October 2013, two years after its launch on August 5, 2011. The spacecraft performed an orbit insertion burn to slow it enough to allow capture. It was expected to make three 53-day orbits before performing another burn on December 11, 2016, that would bring it into a 14-
+
+[5] Juno (spacecraft)
+ 2018 after completing 37 orbits of Jupiter, but now has been commissioned through 2025 to do a further 42 additional orbits of Jupiter as well as close flybys of Ganymede, Europa and Io. The probe was then intended to be deorbited and burnt up in Jupiter's outer atmosphere to avoid any possibility of impact and biological contamination of one of its moons.
+
+## Flight trajectory
+
+## Launch
+
+Juno was launched atop an Atlas V (551 configuration) at Cape Canaveral Air Force Station (CCAFS), Florida on August 5, 2011, 16:25:00 UTC. The Atlas V (AV-029) used a Russian-built RD-180 main engine, powered by kerosene and liquid oxygen. The main engine ignited and underwent checkout then, 3.8 seconds later, the five strap-on solid rocket boosters (SRBs) ignited. Following the SRB burnout, about 93 seconds into the flight, two of the spent boosters fell away from the vehicle, followed 1.5 seconds later by the remaining three. When heating levels had dropped below predetermined limits, the payload fairing that protected Juno during launch and transit through the thickest part of the atmosphere separated, about 3 minutes 24 seconds",y,
+256/0.125/5,s06,Who was the only professional geologist to walk on the Moon?,Harrison Schmitt was the only professional geologist to walk on the Moon【1】.,Harrison Schmitt was the only professional geologist to walk on the Moon.,False,"Context states he was the only professional geologist to land on the Moon, but does not explicitly state he was the only one to walk on it.","[1] Apollo 17
+Apollo 17 (December 7–19, 1972) was the eleventh and final crewed mission of NASA's Apollo program, the sixth and most recent time humans have set foot on the Moon. Commander Gene Cernan and Lunar Module Pilot Harrison Schmitt walked on the Moon, while Command Module Pilot Ronald Evans orbited above. Schmitt was the only professional geologist to land on the Moon; he was selected in place of Joe Engle, as NASA had been under pressure to send a scientist to the Moon. The mission's heavy emphasis on science meant the inclusion of a number of new experiments, including a biological experiment containing five mice that stayed in orbit with Evans.
+Mission planners had two primary goals in deciding on the landing site: to sample lunar highland material older than that at Mare Imbrium and to investigate the possibility of relatively recent volcanic activity. They therefore selected Taurus–Littrow, where formations that had been viewed and pictured from lunar orbit were thought to be volcanic in nature. Since all three crew members had backed up previous Apollo lunar missions, they were familiar with the Apollo spacecraft and had more time for geology training.
+Launched at 12:33 a.m. Eastern Standard Time (EST) on December
+
+[2] Apollo 17
+
+As with previous lunar landings, the Apollo 17 astronauts undertook an extensive training program that included learning to collect samples on the surface, usage of the spacesuits, navigation in the Lunar Roving Vehicle, field geology training, survival training, splashdown and recovery training, and equipment training. The geology field trips were conducted as much as possible as if the astronauts were on the Moon: they would be provided with aerial images and maps, and briefed on features of the site and a suggested routing. The following day, they would follow the route, and have tasks and observations to be done at each of the stops.
+The geology field trips began with one to Big Bend National Park in Texas in October 1971. The early ones were not specifically tailored to prepare the astronauts for Taurus–Littrow, which was not selected until February 1972, but by June, the astronauts were going on field trips to sites specifically selected to prepare for Apollo 17's landing site. Both Cernan and Schmitt had served on backup crews for Apollo landing missions, and were familiar with many of the procedures. Their trainers, such as Gordon Swann, feared that Cernan would defer to Schmitt as a professional geologist on matters within his
+
+[3] Apollo 17
+ astronauts, ""In effect [Schmitt] was running the mission from the Moon. But we set it up this way. All of those within the geological world certainly knew it, and I had a sneaking hunch that the top brass knew it too, but this is a practical way out, and they didn't object.""
+Also participating in some of the geology field trips were the commander and lunar module pilot of the backup crew. The initial field trips took place before the Apollo 15 astronauts were assigned as the backup crew for Apollo 17 in February 1972. Either one or both of Scott and Irwin of Apollo 15 took part in four field trips, though both were present together for only two of them. After they were removed from the backup crew, the new backup commander and LMP, Young and Duke, took part in the final four field trips. On field trips, the backup crew would follow half an hour after the prime crew, performing identical tasks, and have their own simulated CapCom and Mission Control guiding them. The Apollo 17 astronauts had fourteen field trips—the Apollo 11 crew had only one.
+Evans did not go on the geology field trips, having his own set of trainers—by this time, geology training for
+
+[4] Apollo 17
+ had only one.
+Evans did not go on the geology field trips, having his own set of trainers—by this time, geology training for the CMP was well-established. He would fly with a NASA geologist/pilot, Dick Laidley, over geologic features, with part of the exercise conducted at 40,000 feet (12,000 m), and part at 1,000 feet (300 m) to 5,000 feet (1,500 m). The higher altitude was equivalent to what could be seen from the planned lunar orbit of about 60 nmi with binoculars. Evans would be briefed for several hours before each exercise, and given study guides; afterwards, there would be debriefing and evaluation. Evans was trained in lunar geology by Farouk El-Baz late in the training cycle; this continued until close to launch. The CMP was given information regarding the lunar features he would overfly in the CSM and which he was expected to photograph.
+
+## Mission hardware and experiments
+
+## Spacecraft and launch vehicle
+
+The Apollo 17 spacecraft comprised CSM-114 (consisting of Command Module 114 (CM-114) and Service Module 114 (SM-114)); Lunar Module
+
+[5] Apollo 13
+ in flight, which taught them how to react in an emergency. Specialized simulators at other locations were also used by the crew members.
+The astronauts of Apollo 11 had minimal time for geology training, with only six months between crew assignment and launch; higher priorities took much of their time. Apollo 12 saw more such training, including practice in the field, using a CAPCOM and a simulated backroom of scientists, to whom the astronauts had to describe what they saw. Scientist-astronaut Harrison Schmitt saw that there was limited enthusiasm for geology field trips. Believing an inspirational teacher was needed, Schmitt arranged for Lovell and Haise to meet his old professor, Caltech's Lee Silver. The two astronauts, and backups Young and Duke, went on a field trip with Silver at their own time and expense. At the end of their week together, Lovell made Silver their geology mentor, who would be extensively involved in the geology planning for Apollo 13. Farouk El-Baz oversaw the training of Mattingly and his backup, Swigert, which involved describing and photographing simulated lunar landmarks from airplanes. El-Baz had all three prime crew astronauts describe geologic",y,
+256/0.125/5,n07,When was the Perseverance rover launched?,The Perseverance rover was launched on July 30 2020 (at 11:50 UTC) aboard an Atlas V rocket from Cape Canaveral. 【1】【4】,"The Perseverance rover was launched on July 30, 2020.",True,"launched on July 30, 2020","[1] Perseverance (rover)
+Perseverance is a NASA rover that has been exploring Mars since February 18, 2021, as part of the Mars 2020 mission. Built and managed by the Jet Propulsion Laboratory, the car-sized rover was launched on July 30, 2020, from Cape Canaveral aboard an Atlas V rocket and landed in Jezero Crater, a site chosen for its ancient river delta that may preserve evidence of past microbial life.
+The rover's main goals are to search for signs of ancient life, study the planet's geology and climate, and collect rock and regolith samples for possible return to Earth by a future mission. Perseverance also tests technologies intended to support later human exploration, including an experiment that successfully produced oxygen from the thin carbon-dioxide atmosphere.
+Perseverance carries seven primary scientific instruments, 19 cameras, and two microphones. It also deployed the experimental helicopter Ingenuity, which in April 2021 performed the first powered and controlled flight on another planet. Originally intended for up to five flights, Ingenuity completed dozens of sorties before being retired in 2024.
+Powered by a radioisotope thermoelectric generator, Perseverance has an expected mission duration of over a decade. It has provided high-resolution panor
+
+[2] Perseverance (rover)
+ with Earth via a base station onboard Perseverance. Its pre-launch experimental test plan was three flights in 45 days, but it far exceeded expectations and made 72 flights in nearly three years. After its first few flights, it made incrementally more ambitious ones, several of which were recorded by Perseverance's cameras. The first flight was April 19, 2021, at 07:15 UTC, with confirmation from data reception at 10:15 UTC. It was the first powered flight by any aircraft on another planet. On January 18, 2024 (UTC), it made its 72nd and final flight, suffering the loss of a rotor blade (imaged, by Perseverance, lying on the sand roughly 15 m (49 ft) distant from the upright body of Ingenuity), causing NASA to retire it.
+
+## Name
+
+Associate Administrator of NASA's Science Mission Directorate Thomas Zurbuchen selected the name Perseverance following a nationwide K-12 student ""name the rover"" contest that attracted more than 28,000 proposals. A seventh-grade student, Alexander Mather from Lake Braddock Secondary School in Burke, Virginia, submitted the winning entry at the Jet Propulsion Laboratory. In addition to the honor of naming the ro
+
+[3] Perseverance (rover)
+ adapt to any situation, no matter how harsh. We are a species of explorers, and we will meet many setbacks on the way to Mars. However, we can persevere. We, not as a nation but as humans, will not give up. The human race will always persevere into the future.
+
+## Twin rover
+
+JPL built a copy of the Perseverance; a twin rover used for testing and problem solving, OPTIMISM (Operational Perseverance Twin for Integration of Mechanisms and Instruments Sent to Mars), a vehicle system test bed (VSTB). It is housed at the JPL Mars Yard and is used to test operational procedures and to aid in problem solving should any issues arise with Perseverance.
+In June 2026, it was reported that NASA is considering launching the spare rover to the Moon. The mission is called Polar Rover for Observation, Mapping and In-Situ Exploration, or PROMISE.
+
+## Operational history
+
+## Mars transit
+
+The Perseverance rover lifted off successfully on July 30, 2020, at 11:50:00 UTC aboard a United Launch Alliance Atlas V launch vehicle from Space Launch Complex 41, at Cape
+
+[4] Perseverance (rover)
+ off successfully on July 30, 2020, at 11:50:00 UTC aboard a United Launch Alliance Atlas V launch vehicle from Space Launch Complex 41, at Cape Canaveral Air Force Station (CCAFS) in Florida.
+The rover took 29 weeks to travel to Mars and made its landing in Jezero Crater on February 18, 2021, to begin its science phase.
+After May 17, 2022, the rover moved uphill and examined rocks on the surface for evidence of past life on Mars. On its return downhill, it will collect sample rocks to be retrieved and examined by future expeditions.
+
+## Landing
+
+The successful landing of Perseverance in Jezero Crater was announced at 20:55 UTC on February 18, 2021, the signal from Mars taking 11 minutes to arrive at Earth. The rover touched down at 18°26′41″N 77°27′03″E﻿ / ﻿18.4446°N 77.4509°E﻿ / 18.4446; 77.4509, roughly 1 km (0.62 mi) southeast of the center of its 7.7 km × 6.6 km (4.8 mi × 4.1 mi) wide landing ellipse.
+
+[5] Perseverance (rover)
+
+Powered by a radioisotope thermoelectric generator, Perseverance has an expected mission duration of over a decade. It has provided high-resolution panoramas, drilled and cached samples for later retrieval, and identified rocks which may have been habitable for ancient microbial life in Jezero Crater. In July 2024, it discovered the Cheyava Falls rock containing ""possible biosignature."" As of 18 December 2026, Perseverance has been active on Mars for 2072 sols (2129 total days; 5 years, 303 days) since its landing.
+
+## Contents
+
+- 1 Mission 1.1 Science objectives 1.1.1 Results
+- 2 Design
+- 3 Instruments 3.1 Mars Ingenuity helicopter experiment 3.2 Name 3.3 Twin rover
+- 4 Operational history 4.1 Mars transit 4.2 Landing 4.3 Traverse 4.4 Samples cached for the Mars sample-return mission 4.5 Possible biosignature
+- 5 Cost
+- 6 Commemorative artifacts 6.1 ""Send Your Name to Mars"" 6.2 Geocaching in Space Trackable 6.3 Tribute to healthcare workers 6.4 Family portrait of NASA Mars rovers 6.",y,
+256/0.125/5,s29,When did Hayabusa2 return its asteroid samples to Earth?,Hayabusa2 returned its asteroid samples to Earth on 5 December 2020 UTC (which corresponded to 6 December 2020 JST) when the sample‑return capsule landed in Australia【1】【4】.,Hayabusa2 returned its asteroid samples to Earth on 5 December 2020 UTC.,True,It left the asteroid in November 2019 and returned the samples to Earth on 5 December 2020 UTC.,"[1] Hayabusa2
+ m (33 ft) in diameter, exposing pristine material. The next step was the deployment on 4 June 2019 of a reflective target marker in the area near the crater to assist with navigation and descent. The touchdown and sampling took place on 11 July 2019.
+
+## Sample return
+
+The spacecraft collected and stored the samples in separate sealed containers inside the sample-return capsule (SRC), which is equipped with thermal insulation. The container is 40 cm (16 in) external diameter, 20 cm (7.9 in) in height, and a mass of about 16 kg (35 lb).
+At the end of the science phase in November 2019, Hayabusa2 used its ion engines to change orbit and return to Earth. Hours before Hayabusa2 flew past Earth in late 2020, it released the capsule, on 5 December 2020 at 05:30 UTC. The capsule was released spinning at one revolution per three seconds, and re-entered the Earth's atmosphere at 12 km/s (7.5 mi/s). Deploying a radar-reflective parachute at an altitude of about 10 km (6.2 mi), it ejected its heat shield while transmitting a position beacon signal. The sample capsule landed at the Woomera Test Range in Australia
+
+[2] Hayabusa2
+ They functioned nominally and transmitted data. The MASCOT rover deployed successfully on 3 October 2018 and operated for about 16 hours as planned.
+The first sample collection was scheduled to start in late October 2018, but the rovers encountered a landscape with large and small boulders but no surface soil for sampling. Therefore, it was decided to postpone the sample collection plans to 2019 and further evaluate various options for the landing. The first surface sample retrieval took place on 21 February 2019. On 5 April 2019, Hayabusa2 released an impactor to create an artificial crater on the asteroid surface. However, Hayabusa2 initially failed on 14 May 2019 to drop reflective markers necessary onto the surface for guiding the descent and sampling processes, but later it successfully dropped one from an altitude of 9 m (30 ft) on 4 June 2019. The sub-surface sampling took place on 11 July 2019. The spacecraft departed the asteroid on 13 November 2019 (with departure command sent at 01:05 UTC on 13 November 2019). It successfully delivered the samples back to Earth on 6 December 2020 (JST), dropping the contents by parachute in a special container at a location in southern Australia. The samples were retrieved the same day for secure transport back to the JAX
+
+[3] Hayabusa2
+ km (6.2 mi), it ejected its heat shield while transmitting a position beacon signal. The sample capsule landed at the Woomera Test Range in Australia. The total flight distance was 5.24×10^9 km (35.0 AU).
+Any volatile substances will be collected before the sealed containers are opened. The samples will be curated and analyzed at JAXA's Extraterrestrial Sample Curation Center, where international scientists can request a small portion of the samples. The spacecraft brought back a capsule containing carbon-rich asteroid fragments that scientists believe could provide clues about the ancient delivery of water and organic molecules to Earth.
+JAXA is sharing a portion of these samples with NASA. In exchange, NASA is providing JAXA a percentage of a sample from asteroid Bennu, after the agency's OSIRIS-REx spacecraft returned to Earth from the space rock on 24 September 2023.
+A November 2024 study published in Meteoritics & Planetary Science examined a sample returned from the asteroid Ryugu by the Hayabusa2 mission. Despite stringent contamination control measures, terrestrial microorganisms rapidly colonized the sample. Researchers concluded that the observed microbial growth originated from Earthly contamination during sample preparation rather than being indigenous to the asteroid
+
+[4] Hayabusa2
+Hayabusa2 (Japanese: はやぶさ2; lit. 'Peregrine falcon 2') is an asteroid sample-return mission operated by the Japanese state space agency JAXA. It is a successor to the Hayabusa mission, which returned asteroid samples for the first time in June 2010. Hayabusa2 was launched on 3 December 2014 and rendezvoused in space with near-Earth asteroid 162173 Ryugu on 27 June 2018. It surveyed the asteroid for a year and a half and took samples. It left the asteroid in November 2019 and returned the samples to Earth on 5 December 2020 UTC. Its mission was extended through at least 2028, during which it flew by the contact binary asteroid 98943 Torifune in July 2026, and has a planned flyby with the small, rapidly-spinning near-Earth asteroid 2015 BM510 in 2028.
+Hayabusa2 carries multiple science payloads for remote sensing and sampling, and four small rovers to investigate the asteroid surface and analyze the environmental and geological context of the samples collected.
+
+## Contents
+
+- 1 Mission overview
+- 2 Funding and history
+- 3 Spacecraft
+- 4 Firsts
+- 5 Science
+
+[5] Hayabusa2
+ dropping the contents by parachute in a special container at a location in southern Australia. The samples were retrieved the same day for secure transport back to the JAXA labs in Japan.
+After Hayabusa2 completed its primary mission, its mission was extended, and it continued orbiting the Sun using its remaining propellant so that it could visit more asteroids along its flight path. The probe successfully flew-by asteroid 98943 Torifune in July 2026, and it will flyby the micro-asteroid 2015 BM510 in 2028.
+
+## Spacecraft
+
+The design of Hayabusa2 is based on the first Hayabusa spacecraft, with some improvements. It has a mass of 600 kilograms (1,300 lb) including fuel, and electric power is generated by two sets of solar arrays with an output of 2.6 kW at 1 AU, and 1.4 kW at 1.4 AU. The power is stored in eleven inline-mounted 13.2 Ah lithium-ion batteries.
+The spacecraft features four solar-electric ion thrusters for propulsion called μ10, one of which is a backup. These engines use microwaves to convert xenon into plasma (ions), which are accelerated by a",y,
+256/0.125/5,s05,What 'first' does Apollo 8 hold regarding Earth's gravity?,"Apollo 8 was the first crewed mission in which humans left Earth’s gravitational sphere of influence, becoming the first people to enter the Moon’s dominant gravitational field. 【3】",Apollo 8 crew members became the first people to enter the Moon's dominant gravitational field.,True,"the crew of Apollo 8 became the first humans to enter the gravitational sphere of influence of another celestial body. In other words, the effect of the Moon's gravitational force on Apollo 8 became stronger than that of the Earth.","[1] Apollo 8
+ humans had ever traveled. This speed was slightly less than the Earth's escape velocity of 36,747 feet per second (11,200 m/s), but put Apollo 8 into an elongated elliptical Earth orbit, close enough to the Moon to be captured by the Moon's gravity.
+The standard lunar orbit for Apollo missions was planned as a nominal 60-nautical-mile (110 km) circular orbit above the Moon's surface. Initial lunar orbit insertion was an ellipse with a perilune of 60.0 nautical miles (111.1 km) and an apolune of 168.5 nautical miles (312.1 km), at an inclination of 12° from the lunar equator. This was then circularized at 60.7 by 59.7 nautical miles (112.4 by 110.6 km), with an orbital period of 128.7 minutes. The effect of lunar mass concentrations (""mascons"") on the orbit was found to be greater than initially predicted; over the course of the ten lunar orbits lasting twenty hours, the orbital distance was perturbed to 63.6 by 58.6 nautical miles (117.8 by 108.5 km).
+Apollo 8 achieved a maximum distance from Earth of 203
+
+[2] Apollo 8
+Apollo 8 (December 21–27, 1968) was the first crewed spacecraft to leave Earth's gravitational sphere of influence, and the first human spaceflight to reach the Moon. The crew orbited the Moon ten times without landing and then returned to Earth. The three astronauts—Frank Borman, Jim Lovell, and William Anders—were the first humans to see and photograph the far side of the Moon and an Earthrise.
+Apollo 8 launched on December 21, 1968, and was the second crewed spaceflight mission flown in the United States Apollo space program (the first, Apollo 7, stayed in Earth orbit). Apollo 8 was the third flight and the first crewed launch of the Saturn V rocket. It was the first human spaceflight from the Kennedy Space Center, adjacent to Cape Kennedy Air Force Station in Florida.
+Originally planned as the second crewed Apollo Lunar Module and command module test, to be flown in an elliptical medium Earth orbit in early 1969, the mission profile was changed in August 1968 to a more ambitious command-module-only lunar orbital flight to be flown in December, as the lunar module was not yet ready to make its first flight. Astronaut Jim McDivitt's crew, who were training to fly the first
+
+[3] Apollo 8
+ they would be able to see it for the first time.
+Apollo 8 made a second television broadcast at 55 hours into the flight. This time, the crew rigged up filters meant for the still cameras so they could acquire images of the Earth through the telephoto lens. Although difficult to aim, as they had to maneuver the entire spacecraft, the crew was able to transmit back to Earth the first television pictures of the Earth. The crew spent the transmission describing the Earth, what was visible, and the colors they could see. The transmission lasted 23 minutes.
+
+## Lunar sphere of influence
+
+At about 55 hours and 40 minutes into the flight, and 13 hours before entering lunar orbit, the crew of Apollo 8 became the first humans to enter the gravitational sphere of influence of another celestial body. In other words, the effect of the Moon's gravitational force on Apollo 8 became stronger than that of the Earth. At the time it happened, Apollo 8 was 38,759 miles (62,377 km) from the Moon and had a speed of 3,990 ft/s (1,220 m/s) relative to the Moon. This historic moment was of little interest to the crew, since they were still calculating their trajectory with respect to the launch
+
+[4] Apollo 8
+ parking orbit. Apollo 8 was launched into an initial orbit with an apogee of 99.99 nautical miles (185.18 km) and a perigee of 99.57 nautical miles (184.40 km), with an inclination of 32.51° to the Equator, and an orbital period of 88.19 minutes. Propellant venting increased the apogee by 6.4 nautical miles (11.9 km) over the 2 hours, 44 minutes, and 30 seconds spent in the parking orbit.
+This was followed by a trans-lunar injection (TLI) burn of the S-IVB third stage for 318 seconds, accelerating the 63,650 lb (28,870 kg) command and service module and 19,900 lb (9,000 kg) LM test article from an orbital velocity of 25,567 feet per second (7,793 m/s) to the injection velocity of 35,505 ft/s (10,822 m/s) which set a record for the highest speed, relative to Earth, that humans had ever traveled. This speed was slightly less than the Earth's escape velocity of 36,747 feet per second (11,200 m/s),
+
+[5] Apollo 8
+ with modified fuel lines to demonstrate their resistance to leaks and ruptures in vacuum conditions. Once NASA administrators were convinced that the problems had been solved, they gave their approval for a crewed mission using AS-503.
+The Apollo 8 spacecraft was placed on top of the rocket on September 21, and the rocket made the slow 3-mile (4.8 km) journey to the launch pad atop one of NASA's two massive crawler-transporters on October 9. Testing continued all through December until the day before launch, including various levels of readiness testing from December 5 through 11. Final testing of modifications to address the problems of pogo oscillation, ruptured fuel lines, and bad igniter lines took place on December 18, three days before the scheduled launch.
+
+## Mission
+
+## Parameter summary
+
+As the first crewed spacecraft to orbit more than one celestial body, Apollo 8's profile had two different sets of orbital parameters, separated by a translunar injection maneuver. Apollo lunar missions would begin with a nominal 100-nautical-mile (185.2 km) circular Earth parking orbit. Apollo 8 was launched into an initial orbit with an apogee of 99.99 nautical miles (185.18 km) and a",y,
+256/0.125/5,s19,Why was the Galileo spacecraft deliberately crashed into Jupiter?,The Galileo spacecraft was deliberately crashed into Jupiter to avoid contaminating Jupiter’s moons—especially Europa—with any Earth microbes that might have survived on the probe. [1][2],The crash was performed to avoid contaminating Jupiter’s moons with Earth microbes.,False,"Context states it was to prevent forward contamination of possible life of Jupiter's moon Europa, but does not mention 'Earth microbes'.","[1] Galileo (spacecraft)
+05 volts.
+
+## Scientific instruments
+
+The probe included seven instruments for taking data on its plunge into Jupiter:
+In addition, the probe's heat shield contained instrumentation to measure ablation during descent.
+
+## Termination
+
+Lacking the fuel to escape Jupiter's gravity well, at the end of Galileo's life, the main spacecraft was deliberately crashed into Jupiter on September 21, 2003, to prevent forward contamination of possible life of Jupiter's moon Europa.
+
+## Names
+
+The Galileo Probe had COSPAR ID 1989-084E while the orbiter had id 1989-084B. Names for the spacecraft include Galileo Probe or Jupiter Entry Probe abbreviated JEP. The related COSPAR IDs of the Galileo mission were:
+- 1989-084A STS 34
+- 1989-084B Galileo
+- 1989-084C IUS (Orbus 21)
+- 1989-084D IUS (Orbus 6E)
+- 1989-084E Galileo Probe
+
+
+[2] Galileo (spacecraft)
+ by maintaining a fixed orientation with reference to the Sun and a star. Galileo did both. One section of the spacecraft rotated at three revolutions per minute, keeping Galileo stable and holding six instruments that gathered data from many different directions, including the fields and particles instruments.
+Galileo was intentionally destroyed in Jupiter's atmosphere on September 21, 2003, to prevent it from contaminating any of Jupiter's moons. The next orbiter to be sent to Jupiter was Juno, which arrived on July 5, 2016.
+
+## Contents
+
+- 1 Development
+- 2 Command and Data Handling (CDH)
+- 3 Propulsion
+- 4 Electrical power
+- 5 Telecommunications
+- 6 Instruments 6.1 Despun section 6.1.1 Solid-state imager (SSI) 6.1.2 Near-infrared mapping spectrometer (NIMS) 6.1.3 Ultraviolet spectrometer / extreme ultraviolet spectrometer (UVS/EUV) 6.1.4 Photopolarimeter–radiometer (PPR) 6.2 Spun section 6.2.1 Dust-detector subsystem (DDS) 6.2.2 Energetic-particles detector (EPD) 6.
+
+[3] Galileo (spacecraft)
+ in Florida. Due to the Space Shuttle Challenger disaster, the May launch date could not be met, and the mission was rescheduled to October 12, 1989. The Galileo spacecraft would be launched by the STS-34 mission in the Space Shuttle Atlantis. As the launch date of Galileo neared, anti-nuclear groups, concerned over what they perceived as an unacceptable risk to the public's safety from the plutonium in the Galileo's radioisotope thermoelectric generators (RTGs) and General Purpose Heat Source (GPHS) modules, sought a court injunction prohibiting Galileo's launch. RTGs were necessary for deep space probes because they had to fly distances from the Sun that made the use of solar energy impractical.
+The launch was delayed twice more: by a faulty main engine controller that forced a postponement to October 17, and then by inclement weather, which necessitated a postponement to the following day, but this was not a concern since the launch window extended until November 21. Atlantis finally lifted off at 16:53:40 UTC on October 18, and went into a 343-kilometer (213 mi) orbit. Galileo was successfully deployed at 00:15 UTC on October 19.
+
+[4] Galileo (spacecraft)
+ the orbiter and probe together had a mass of 2,562 kg (5,648 lb) and stood 6.15 m (20.2 ft) tall. Spacecraft are normally stabilized either by spinning around a fixed axis or by maintaining a fixed orientation with reference the Sun and a star; Galileo did both. One section of the spacecraft rotated at 3 revolutions per minute, keeping Galileo stable and holding six instruments that gathered data from many different directions, including the fields and particles instruments. Back on the ground, the mission operations team used software containing 650,000 lines of code in the orbit sequence design process; 1,615,000 lines in the telemetry interpretation; and 550,000 lines of code in navigation. All of the spacecraft components and spare parts received a minimum of 2,000 hours of testing. The spacecraft was designed to last for at least five years—long enough to reach Jupiter and perform its mission.
+On December 19, 1985, it departed the JPL in Pasadena, California, on the first leg of its journey, a road trip to the Kennedy Space Center in Florida. Due to the Space Shuttle Challenger disaster, the May launch date could not be met, and the mission was rescheduled to October
+
+[5] Galileo (spacecraft)
+ under the conditions found on Jupiter would not be available until 1980. NASA management designated the Jet Propulsion Laboratory (JPL) as the lead center for the Jupiter Orbiter Probe (JOP) project. The JOP would be the fifth spacecraft to visit Jupiter, but the first to orbit it, and the probe would be the first to enter its atmosphere.
+An important decision made at this time was to use a Mariner program spacecraft like that used for Voyager for the Jupiter orbiter, rather than a Pioneer. Pioneer was stabilized by spinning the spacecraft at 60 rpm, which gave a 360-degree view of the surroundings, and did not require an attitude control system. In contrast, Mariner had an attitude control system with three gyroscopes and two sets of six nitrogen jet thrusters. Attitude was determined with reference to the Sun and Canopus, which were monitored with two primary and four secondary sensors. There was also an inertial reference unit and an accelerometer. This allowed it to take high-resolution images, but the functionality came at a cost of increased weight. A Mariner weighed 722 kilograms (1,592 lb) compared to just 146 kilograms (322 lb) for a Pioneer.
+John R. Casani,",y,
+256/0.125/5,s19,Why was the Galileo spacecraft deliberately crashed into Jupiter?,The Galileo spacecraft was deliberately crashed into Jupiter to avoid contaminating Jupiter’s moons—especially Europa—with any Earth microbes that might have survived on the probe. [1][2],Europa was a primary moon of concern for contamination.,False,"Context mentions preventing forward contamination of possible life of Jupiter's moon Europa, but does not describe it as a 'primary moon of concern'.","[1] Galileo (spacecraft)
+05 volts.
+
+## Scientific instruments
+
+The probe included seven instruments for taking data on its plunge into Jupiter:
+In addition, the probe's heat shield contained instrumentation to measure ablation during descent.
+
+## Termination
+
+Lacking the fuel to escape Jupiter's gravity well, at the end of Galileo's life, the main spacecraft was deliberately crashed into Jupiter on September 21, 2003, to prevent forward contamination of possible life of Jupiter's moon Europa.
+
+## Names
+
+The Galileo Probe had COSPAR ID 1989-084E while the orbiter had id 1989-084B. Names for the spacecraft include Galileo Probe or Jupiter Entry Probe abbreviated JEP. The related COSPAR IDs of the Galileo mission were:
+- 1989-084A STS 34
+- 1989-084B Galileo
+- 1989-084C IUS (Orbus 21)
+- 1989-084D IUS (Orbus 6E)
+- 1989-084E Galileo Probe
+
+
+[2] Galileo (spacecraft)
+ by maintaining a fixed orientation with reference to the Sun and a star. Galileo did both. One section of the spacecraft rotated at three revolutions per minute, keeping Galileo stable and holding six instruments that gathered data from many different directions, including the fields and particles instruments.
+Galileo was intentionally destroyed in Jupiter's atmosphere on September 21, 2003, to prevent it from contaminating any of Jupiter's moons. The next orbiter to be sent to Jupiter was Juno, which arrived on July 5, 2016.
+
+## Contents
+
+- 1 Development
+- 2 Command and Data Handling (CDH)
+- 3 Propulsion
+- 4 Electrical power
+- 5 Telecommunications
+- 6 Instruments 6.1 Despun section 6.1.1 Solid-state imager (SSI) 6.1.2 Near-infrared mapping spectrometer (NIMS) 6.1.3 Ultraviolet spectrometer / extreme ultraviolet spectrometer (UVS/EUV) 6.1.4 Photopolarimeter–radiometer (PPR) 6.2 Spun section 6.2.1 Dust-detector subsystem (DDS) 6.2.2 Energetic-particles detector (EPD) 6.
+
+[3] Galileo (spacecraft)
+ in Florida. Due to the Space Shuttle Challenger disaster, the May launch date could not be met, and the mission was rescheduled to October 12, 1989. The Galileo spacecraft would be launched by the STS-34 mission in the Space Shuttle Atlantis. As the launch date of Galileo neared, anti-nuclear groups, concerned over what they perceived as an unacceptable risk to the public's safety from the plutonium in the Galileo's radioisotope thermoelectric generators (RTGs) and General Purpose Heat Source (GPHS) modules, sought a court injunction prohibiting Galileo's launch. RTGs were necessary for deep space probes because they had to fly distances from the Sun that made the use of solar energy impractical.
+The launch was delayed twice more: by a faulty main engine controller that forced a postponement to October 17, and then by inclement weather, which necessitated a postponement to the following day, but this was not a concern since the launch window extended until November 21. Atlantis finally lifted off at 16:53:40 UTC on October 18, and went into a 343-kilometer (213 mi) orbit. Galileo was successfully deployed at 00:15 UTC on October 19.
+
+[4] Galileo (spacecraft)
+ the orbiter and probe together had a mass of 2,562 kg (5,648 lb) and stood 6.15 m (20.2 ft) tall. Spacecraft are normally stabilized either by spinning around a fixed axis or by maintaining a fixed orientation with reference the Sun and a star; Galileo did both. One section of the spacecraft rotated at 3 revolutions per minute, keeping Galileo stable and holding six instruments that gathered data from many different directions, including the fields and particles instruments. Back on the ground, the mission operations team used software containing 650,000 lines of code in the orbit sequence design process; 1,615,000 lines in the telemetry interpretation; and 550,000 lines of code in navigation. All of the spacecraft components and spare parts received a minimum of 2,000 hours of testing. The spacecraft was designed to last for at least five years—long enough to reach Jupiter and perform its mission.
+On December 19, 1985, it departed the JPL in Pasadena, California, on the first leg of its journey, a road trip to the Kennedy Space Center in Florida. Due to the Space Shuttle Challenger disaster, the May launch date could not be met, and the mission was rescheduled to October
+
+[5] Galileo (spacecraft)
+ under the conditions found on Jupiter would not be available until 1980. NASA management designated the Jet Propulsion Laboratory (JPL) as the lead center for the Jupiter Orbiter Probe (JOP) project. The JOP would be the fifth spacecraft to visit Jupiter, but the first to orbit it, and the probe would be the first to enter its atmosphere.
+An important decision made at this time was to use a Mariner program spacecraft like that used for Voyager for the Jupiter orbiter, rather than a Pioneer. Pioneer was stabilized by spinning the spacecraft at 60 rpm, which gave a 360-degree view of the surroundings, and did not require an attitude control system. In contrast, Mariner had an attitude control system with three gyroscopes and two sets of six nitrogen jet thrusters. Attitude was determined with reference to the Sun and Canopus, which were monitored with two primary and four secondary sensors. There was also an inertial reference unit and an accelerometer. This allowed it to take high-resolution images, but the functionality came at a cost of increased weight. A Mariner weighed 722 kilograms (1,592 lb) compared to just 146 kilograms (322 lb) for a Pioneer.
+John R. Casani,",y,
+256/0.125/5,s21,Where on Mars did the Curiosity rover land?,Curiosity landed at Bradbury Landing on Aeolis Palus inside Gale crater (coordinates 4°35′22″S 137°26′30″E) on Mars【3】【5】.,The landing coordinates are 4°35′22″S 137°26′30″E.,True,The landing site coordinates are: 4°35′22″S 137°26′30″E,"[1] Curiosity (rover)
+ Curiosity, on the other hand, was active when it touched down on the surface of Mars, employing the rover suspension system for the final set-down.
+Curiosity transformed from its stowed flight configuration to a landing configuration while the MSL spacecraft simultaneously lowered it beneath the spacecraft descent stage with a 20 m (66 ft) tether from the ""sky crane"" system to a soft landing – wheels down – on the surface of Mars. After the rover touched down it waited two seconds to confirm that it was on solid ground then fired several pyrotechnic fasteners activating cable cutters on the bridle to free itself from the spacecraft descent stage. The descent stage then flew away to a crash landing, and the rover prepared itself to begin the science portion of the mission.
+
+## Travel status
+
+As of August 16, 2024, the rover had driven 35.5 km (22.1 mi) from its landing site. As of December 18, 2026 it has driven 36.86 km (22.90 mi) from its landing site over 5107 sols (Martian days), and as of January 2025, its elevation had changed over 740 m (2,430 ft) upward.
+
+
+
+[2] Curiosity (rover)
+ by sediments; first water-deposited, and then wind-deposited, possibly until it was completely covered. Wind erosion then scoured out the sediments, leaving an isolated 5.5 km (3.4 mi) mountain, Aeolis Mons (""Mount Sharp""), at the center of the 154 km (96 mi) wide crater. Thus, it is believed that the rover may have the opportunity to study two billion years of Martian history in the sediments exposed in the mountain. Additionally, its landing site is near an alluvial fan, which is hypothesized to be the result of a flow of ground water, either before the deposition of the eroded sediments or else in relatively recent geologic history.
+According to NASA, an estimated 20,000 to 40,000 heat-resistant bacterial spores were on Curiosity at launch, and as many as 1,000 times that number may not have been counted.
+
+## Rover's landing system
+
+Previous NASA Mars rovers became active only after the successful entry, descent and landing on the Martian surface. Curiosity, on the other hand, was active when it touched down on the surface of Mars, employing the rover suspension system for the final set-down
+
+[3] Curiosity (rover)
+ not allowing ""JPL"" to be imprinted to the wheels as text. The rover is capable of climbing sand dunes with slopes up to 12.5°. Based on the center of mass, the vehicle can withstand a tilt of at least 50° in any direction without overturning, but automatic sensors limit the rover from exceeding 30° tilts. After six years of use, the wheels are visibly worn with punctures and tears.
+
+## Landing
+
+Curiosity landed in Quad 51 (nicknamed Yellowknife) of Aeolis Palus in the crater Gale. The landing site coordinates are: 4°35′22″S 137°26′30″E﻿ / ﻿4.5895°S 137.4417°E﻿ / -4.5895; 137.4417. The location was named Bradbury Landing on August 22, 2012, in honor of science fiction author Ray Bradbury. Gale, an estimated 3.5 to 3.8 billion-year-old impact crater, is hypothesized to have first been gradually filled in by sediments; first water-deposited, and then wind-deposited, possibly until it was completely covered. Wind erosion then scoured out
+
+[4] Perseverance (rover)
+) southeast of the center of its 7.7 km × 6.6 km (4.8 mi × 4.1 mi) wide landing ellipse. It came down pointed almost directly to the southeast, with the RTG on the back of the vehicle pointing northwest. The descent stage (""sky crane""), parachute and heat shield all came to rest within 1.5 km of the rover (see satellite image). Having come within five meters (16 ft) of its target, the landing was more accurate than any previous Mars landing; a feat enabled by the experience gained from Curiosity's landing and the use of new steering technology.
+One such new technology is Terrain Relative Navigation (TRN), a technique in which the rover compares images of the surface taken during its descent with reference maps, allowing it to make last minute adjustments to its course. The rover also uses the images to select a safe landing site at the last minute, allowing it to land in relatively unhazardous terrain. This enables it to land much closer to its science objectives than previous missions, which all had to use a landing ellipse devoid of hazards.
+The landing occurred in the late afternoon, with the first images taken at 15:53:58 on the mission clock
+
+[5] Curiosity (rover)
+Curiosity is a Mars rover that is exploring Gale crater and Mount Sharp on Mars as part of NASA's Mars Science Laboratory (MSL) mission. Launched in 2011 and landed the following year, the car-sized rover continues to operate more than a decade after its original two-year mission.
+Curiosity was launched from Cape Canaveral, Florida, on November 26, 2011, at 15:02:00 UTC and landed on Aeolis Palus inside Gale crater on Mars on August 6, 2012, 05:17:57 UTC. The Bradbury Landing site was less than 2.4 km (1.5 mi) from the center of the rover's touchdown target after a 560 million km (350 million mi) journey.
+Mission goals include an investigation of the Martian climate and geology, an assessment of whether the selected field site inside Gale has ever offered environmental conditions favorable for microbial life (including investigation of the role of water), and planetary habitability studies in preparation for human exploration.
+In December 2012, Curiosity's two-year mission was extended indefinitely. On August 6, 2022, a detailed overview of accomplishments by the Curiosity rover for the last ten years was reported. The",y,
+256/0.125/5,s25,What were the names of Chandrayaan-3's lander and rover?,The lander was named **Vikram** and the rover was named **Pragyan**【4】.,Chandrayaan-3's lander was named Vikram.,True,"The mission consists of Vikram, a lunar lander","[1] Chandrayaan-3
+ to successfully land on the Moon, after the Soviet space program, NASA and CNSA, and the first in human history to achieve a soft landing near the lunar south pole.
+The lander was not built to withstand the cold temperatures of the lunar night, so it was shut down at sunset over the landing site, twelve days after landing. The orbiting propulsion module remained operational and was repurposed for scientific observations of Earth; it was shifted from lunar orbit to a high Earth orbit on 22 November 2023, where it remains in service.
+
+## Contents
+
+- 1 History
+- 2 Objectives
+- 3 Spacecraft 3.1 Design 3.1.1 Propulsion module 3.1.2 Vikram lander 3.1.3 Rover pragyan 3.2 Payloads 3.2.1 On lander 3.2.2 On rover 3.2.3 On the propulsion module
+- 4 Mission profile 4.1 Launch 4.2 Orbit 4.3 Landing 4.4 Surface operations 4.5 Propulsion module reinserted to orbit around Earth 4.6 Propulsion module additional lunar flyby phase 4.7 Mission life 4.8 Team
+- 5 Funding
+-
+
+[2] Chandrayaan-3
+ the Moon.
+- Conducting and observing experiments on the materials available on the lunar surface to better understand the composition of the Moon.
+
+## Spacecraft
+
+## Design
+
+Chandrayaan-3 comprises three main components: a propulsion module, lander module, and rover.
+
+## Propulsion module
+
+The propulsion module carried the lander and rover configuration to a 100-kilometre (62 mi) lunar orbit. It was a box-like structure with a large solar panel mounted on one side and a cylindrical mounting structure for the lander (the Intermodular Adapter Cone) on top.
+A few months after the conclusion of the lander portion of the mission, ISRO officials said that the propulsion module was equipped with two radioisotope heating units (RHU), designed and developed by Bhabha Atomic Research Centre (BARC). RHUs keep spacecraft at their operational temperature using the decay of radioactive material, to generate electricity to power heaters. Chandrayaan-3 project director P Veeramuthuvel said ISRO may use nuclear resources to maintain instruments in future rovers. ISRO officials later said the RHUs could not be installed on Chandrayaan-3
+
+[3] Chandrayaan-3
+RO improved the structural rigidity, increased polling in instruments, increased data frequency and transmission, and added additional multiple contingency systems to improve lander survivability in the event of failure during descent and landing.
+
+## Rover pragyan
+
+The Pragyan rover is a six-wheeled vehicle with a mass of 26 kilograms (57 pounds). It is 917 by 750 by 397 millimetres (36.1 in × 29.5 in × 15.6 in) in size. The rover is expected to take multiple measurements to support research into the composition of the lunar surface, the presence of water ice in the lunar soil, the history of lunar impacts, and the evolution of the Moon's atmosphere.
+
+## Payloads
+
+## On lander
+
+- Chandra's Surface Thermophysical Experiment (ChaSTE) will measure the thermal conductivity and temperature of the lunar surface.
+- Instrument for Lunar Seismic Activity (ILSA) will measure the seismicity around the landing site.
+- Radio Anatomy of Moon Bound Hypersensitive Ionosphere and Atmosphere—Langmuir Probe (RAMBHA-LP) will estimate the near-surface plasma density over time.
+- Laser Retro
+
+[4] Chandrayaan-3
+Chandrayaan-3 (CHUN-drə-YAHN /ˌtʃʌndrəˈjɑːn/; pronunciationⓘ; from Sanskrit: Chandra, ""Moon"" and yāna, ""craft, vehicle"") is the third mission in the Chandrayaan programme, a series of lunar-exploration missions developed by ISRO. The mission consists of Vikram, a lunar lander, and Pragyan, a lunar rover, as replacements for the equivalents on Chandrayaan-2, which had crashed on landing in 2019.
+Chandrayaan-3 was launched on 14 July 2023, at 14:35 IST from Satish Dhawan Space Centre (SDSC) in Sriharikota, Andhra Pradesh. It entered lunar orbit on 5 August, and touched down near the lunar south pole, at 69°S, on 23 August 2023 at 18:04 IST (12:34 UTC). With this landing, ISRO became the fourth national space agency to successfully land on the Moon, after the Soviet space program, NASA and CNSA, and the first in human history to achieve a soft landing near the lunar
+
+[5] Chandrayaan-3
+rayaan-3 lander.
+The American Institute of Aeronautics and Astronautics presented Chandrayaan-3 with the 2026 Goddard Astronautics Award on 21 May 2026, during the AIAA ASCEND 2026 conference in Washington, D.C. The award honors Chandrayaan-3's accomplishment of becoming the first spacecraft to successfully land close to the south pole of the Moon. The mission confirmed the presence of essential chemical elements in the lunar south pole, indicating that local resources might eventually support manufacturing operations on the lunar surface.
+",y,
+256/0.125/5,n02,When was Voyager 1 launched?,Voyager 1 was launched on September 5 1977【2】【3】.,"Voyager 1 was launched on September 5, 1977.",True,"The Voyager 1 probe was launched on September 5, 1977","[1] Voyager 1
+ the solar wind at that location in space in March 2011 (~33 years 6 months from launch). A test roll in February had confirmed the spacecraft's ability to maneuver and reorient itself. The course of the spacecraft was not changed. It rotated 70 degrees counterclockwise with respect to Earth to detect the solar wind. This was the first time the spacecraft had done any major maneuvering since the Family Portrait photograph of the planets was taken in 1990. After the first roll the spacecraft had no problem in reorienting itself with Alpha Centauri, Voyager 1's guide star, and it resumed sending transmissions back to Earth. Voyager 1 was expected to enter interstellar space ""at any time"". Voyager 2 was still detecting outward flow of solar wind at that point but it was estimated that in the following months or years it would experience the same conditions as Voyager 1.
+The spacecraft was reported at 12.44° declination and 17.163 hours right ascension, and at an ecliptic latitude of 34.9° (the ecliptic latitude changes very slowly), placing it in the constellation Ophiuchus as observed from the Earth on May 21, 2011.
+On December 1, 2011, it was announced that Voyager 1 had
+
+[2] Voyager 1
+ the craft. As of November 14th, no scientific or engineering data is being transmitted, and only an empty ""carrier signal"" is being transmitted.
+
+## Mission profile
+
+## Timeline of travel
+
+## Launch and trajectory
+
+The Voyager 1 probe was launched on September 5, 1977, from Launch Complex 41 at the Cape Canaveral Air Force Station, aboard a Titan IIIE launch vehicle. The Voyager 2 probe had been launched two weeks earlier, on August 20, 1977. Voyager 1 reached both Jupiter and Saturn sooner, following a shorter trajectory.
+Voyager 1's launch almost failed because Titan's LR-91 second stage shut down prematurely, leaving 1,200 pounds (540 kg) of propellant unburned. Recognizing the deficiency, the Centaur stage's onboard computers ordered a burn far longer than planned to compensate. Centaur extended its own burn and was able to give Voyager 1 the additional velocity it needed.
+At cutoff, the Centaur was only 3.4 seconds from propellant exhaustion. If the same failure had occurred during Voyager 2's launch a few weeks earlier, the Centaur would have run out of propellant before the probe reached the correct trajectory. Jupiter was in a
+
+[3] Voyager 1
+Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program, to study the outer Solar System and the interstellar space beyond the Sun's heliosphere. At a distance of 173.02 AU (25.9 billion km; 16.1 billion mi) as of November 2026, it is the most distant human-made object from Earth.
+It was launched 16 days after its twin, Voyager 2. It communicates through the NASA Deep Space Network (DSN) to receive routine commands and to transmit data to Earth. Real-time distance and velocity data are provided by NASA and JPL.
+The probe made flybys of Jupiter, Saturn, and Saturn's largest moon, Titan. NASA had a choice of either conducting a Pluto or Titan flyby. Exploration of Titan took priority because it was known to have a substantial atmosphere. Voyager 1 studied the weather, magnetic fields, and rings of the two gas giants and was the first probe to provide detailed images of their moons.
+As part of the Voyager program and like its sister craft Voyager 2, the spacecraft's extended mission is to locate and study the regions and boundaries of the outer heliosphere and to begin
+
+[4] Voyager 1
+ to return engineering data until 2036.
+
+## Contents
+
+- 1 Mission background 1.1 Spacecraft components 1.1.1 Communication system 1.1.2 Power 1.1.3 Computers 1.1.4 Scientific instruments
+- 2 Mission profile 2.1 Timeline of travel 2.2 Launch and trajectory 2.3 Flyby of Jupiter 2.4 Flyby of Saturn 2.5 Exit from the heliosphere 2.5.1 Termination shock 2.5.2 Heliosheath 2.5.3 Heliopause 2.6 Interstellar medium
+- 3 Future of the probe 3.1 Remaining lifespan 3.2 Concerns with the orientation thrusters 3.3 Communication issues 3.4 Far future
+- 4 Golden record
+- 5 See also
+- 6 References
+- 7 External links
+
+## Mission background
+
+A 1960s proposal for a Grand Tour to study the outer planets led NASA to begin work on a mission during the early 1970s. Initially, Voyager 1 was planned as Mariner 11 of the Mariner program. Due to budget cuts, the mission was reduced to a flyby of Jupiter and Saturn and renamed the Mariner Jupiter-Saturn probes. The
+
+[5] Voyager 1
+ and like its sister craft Voyager 2, the spacecraft's extended mission is to locate and study the regions and boundaries of the outer heliosphere and to begin exploring the interstellar medium. Voyager 1 crossed the heliopause and entered interstellar space on August 25, 2012, making it the first spacecraft to do so. Two years later, Voyager 1 began experiencing a third wave of coronal mass ejections from the Sun that continued to at least December 15, 2014, further confirming that the probe is in interstellar space.
+In 2017, the Voyager team successfully fired the spacecraft's trajectory correction maneuver (TCM) thrusters for the first time since 1980, enabling the mission to be extended by two to three years. Voyager 1 experienced successful revivals of several thrusters in 2018, 2019, and 2025.
+Voyager 1's extended mission is expected to continue to return scientific data for several more years. As of 2026, two instruments are operational and returning data: the Plasma Wave Subsystem and magnetometer. Its radioisotope thermoelectric generators (RTGs) may supply enough electric power to return engineering data until 2036.
+
+## Contents
+
+- 1 Mission background 1.1 Spacecraft components 1.1.1 Communication system 1",y,
+256/0.125/5,s32,In what month and year did the Apollo–Soyuz mission fly?,The Apollo–Soyuz mission flew in July 1975【2】.,The Apollo–Soyuz mission flew in July 1975.,True,conducted jointly by the United States and the Soviet Union in July 1975,"[1] Apollo–Soyuz
+ cosmonauts Alexei Leonov and Valery Kubasov. They carried out joint and independent experiments, including an arranged solar eclipse created by the Apollo spacecraft to allow Soyuz instruments to photograph the solar corona. Preparations for the mission provided experience for later joint American–Russian space flights, such as the Shuttle–Mir program and the International Space Station.
+Apollo–Soyuz was the last crewed U.S. spaceflight for nearly six years until STS-1, the first launch of the Space Shuttle on 12 April 1981.
+
+## Contents
+
+- 1 Historical background
+- 2 Apollo crew 2.1 Backup crew 2.2 Crew notes
+- 3 Soyuz crew 3.1 Backup crew
+- 4 Mission summary 4.1 Background 4.2 Launch and mission 4.3 Re-entry and aftermath
+- 5 Legacy 5.1 Technical 5.2 Political 5.3 Cultural 5.4 Scientific
+- 6 Spacecraft locations
+- 7 Commemorations 7.1 Monument 7.2 Mission Control Center
+- 8 Program cost
+- 9 See also
+- 10 References
+- 11 External links
+
+## Historical background
+
+The purpose and catalyst of Apollo
+
+[2] Apollo–Soyuz
+Apollo–Soyuz was the first crewed international space mission, conducted jointly by the United States and the Soviet Union in July 1975. Millions watched on television as an American Apollo spacecraft docked with a Soviet Soyuz capsule. The mission and its symbolic ""handshake in space"" became an emblem of détente during the Cold War.
+The Americans referred to the flight as the Apollo–Soyuz Test Project (ASTP), while the Soviets called it Experimental flight ""Soyuz""–""Apollo"" (Russian: Экспериментальный полёт «Союз»–«Аполлон», romanized: Eksperimentalniy polyot ""Soyuz""–""Apollon"") and designated the spacecraft Soyuz 19. The unnumbered Apollo vehicle was a leftover from the canceled Apollo missions program and was the final Apollo module to fly.
+The crew consisted of American astronauts Thomas P. Stafford, Vance D. Brand, and Deke Slayton, and Soviet cosmonauts Alexei Leonov and Valery Kubasov. They carried out joint and independent experiments, including an arranged solar eclipse created by the Apollo
+
+[3] Apollo–Soyuz
+ between the Apollo and Soyuz. Six ASTP-class Soyuz spacecraft were built in total, including the one used. Before the actual mission, two craft were launched uncrewed as Kosmos satellites. The third was launched as the crewed Soyuz 16 flight as a rehearsal in order to test the APAS docking mechanism. Another craft was used fully fueled as a ""hot backup"" at the launch site – later it was disassembled. And the sixth craft was available as a ""cold"" backup; it was later used on the last ""solo"" Soyuz flight in 1976, but with the APAS docking adapter replaced by the MKF-6 multispectral camera.
+
+## Launch and mission
+
+The Soyuz and Apollo flights launched within seven-and-a-half hours of each other on July 15, 1975, and docked on July 17, 1975. Three hours later, the two mission commanders, Stafford and Leonov, exchanged the first international handshake in space through the open hatch of the Soyuz. NASA had calculated that the historic handshake would have taken place over the British seaside resort of Bognor Regis, but a delay resulted in its occurrence being over the city
+
+[4] Apollo–Soyuz
+
+- 8 Program cost
+- 9 See also
+- 10 References
+- 11 External links
+
+## Historical background
+
+The purpose and catalyst of Apollo–Soyuz was the policy of détente between the two Cold War superpowers: the United States and the Soviet Union. Tensions ran high between the two world superpowers while the United States was engaged in the Vietnam War. Meanwhile, the Soviet press was highly critical of the Apollo space missions, printing ""the armed intrusion of the United States and Saigon puppets into Laos is a shameless trampling underfoot of international law"" over a photograph of the Apollo 14 launch in 1971. Although Soviet leader Nikita Khrushchev made the Soviet Union's policy of détente official in his 1956 doctrine of peaceful coexistence at the 20th Congress of the Communist Party of the Soviet Union, the two nations seemed to be in perpetual conflict.
+After John Glenn's 1962 orbital flight, an exchange of letters between U.S. president John F. Kennedy and Soviet premier Nikita Khrushchev led to a series of discussions led by NASA Deputy Administrator Hugh Dryden and Soviet scientist Anatoly Blagonravov. Their 1962 talks led to the Dryden–Blagonravov
+
+[5] Apollo–Soyuz
+## Background
+
+The ASTP entailed the docking of an American Apollo command and service module (CSM) with a Soviet Soyuz 7K-TM spacecraft. Although the Soyuz was given a mission designation number (Soyuz 19) as part of the ongoing Soyuz programme, its radio call sign was simply ""Soyuz"" for the duration of the joint mission. The Apollo mission was not a numbered mission of the Apollo program, and similarly bore the call sign ""Apollo"". Despite this, the press and NASA have referred to the mission as ""Apollo 18"", but this should not be confused with the canceled lunar mission.
+The Apollo spacecraft was launched with a docking module specially designed to enable the two spacecraft to dock with each other, used only once for this mission. The Saturn IB launch vehicle and CSM were surplus material. Like the Apollo Lunar Module, the docking module had to be retrieved from the S-IVB upper-stage of the Saturn IB rocket after launch. The docking module was designed as both an airlock – as the Apollo was pressurized at about 5 psi (34 kPa) using pure oxygen, while the Soyuz used a nitrogen/oxygen atmosphere at sea level pressure (about 15",y,
+256/0.125/5,s14,On what date did the Huygens probe enter the atmosphere of Titan?,"The Huygens probe entered Titan’s atmosphere on January 14, 2005【2】.","The Huygens probe entered Titan's atmosphere on January 14, 2005.",True,"It entered the atmosphere of Titan on January 14, 2005","[1] Cassini–Huygens
+ a day after orbit insertion, when it approached to within 339,000 km (211,000 mi) of Titan. Images taken through special filters (able to see through the moon's global haze) showed south polar clouds thought to be composed of methane and surface features with widely differing brightness. On October 27, 2004, the spacecraft executed the first of the 45 planned close flybys of Titan when it passed a mere 1,200 km (750 mi) above the moon. Almost four gigabits of data were collected and transmitted to Earth, including the first radar images of the moon's haze-enshrouded surface. It revealed the surface of Titan (at least the area covered by radar) to be relatively level, with topography reaching no more than about 50 m (160 ft) in altitude. The flyby provided a remarkable increase in imaging resolution over previous coverage. Images with up to 100 times better resolution were taken and are typical of resolutions planned for subsequent Titan flybys. Cassini collected pictures of Titan and the lakes of methane were similar to the lakes of water on Earth.
+
+## Huygens lands on Titan
+
+Cassini released the Huygens probe on December 25, 2004, by means of a spring and spiral rails intended to
+
+[2] Cassini–Huygens
+ Huygens lands on Titan
+
+Cassini released the Huygens probe on December 25, 2004, by means of a spring and spiral rails intended to rotate the probe for greater stability. It entered the atmosphere of Titan on January 14, 2005, and after a two-and-a-half-hour descent landed on solid ground. Although Cassini successfully relayed 350 of the pictures that it received from Huygens of its descent and landing site, a malfunction in one of the communications channels resulted in the loss of a further 350 pictures.
+
+## Enceladus flybys
+
+During the first two close flybys of the moon Enceladus in 2005, Cassini discovered a deflection in the local magnetic field that is characteristic for the existence of a thin but significant atmosphere. Other measurements obtained at that time point to ionized water vapor as its main constituent. Cassini later observed water ice geysers erupting from the south pole of Enceladus, which gives more credibility to the idea that Enceladus is supplying the particles of Saturn's E ring. Mission scientists began to suspect that there may be pockets of liquid water near the surface of the moon that fuel the eruptions.
+On March 12, 2008, Cassini made
+
+[3] Cassini–Huygens
+ hemisphere.
+- Measuring the three-dimensional structure and dynamic behavior of the magnetosphere.
+- Studying the dynamic behavior of Saturn's atmosphere at cloud level.
+- Studying the time variability of Titan's clouds and hazes.
+- Characterizing Titan's surface on a regional scale.
+Cassini–Huygens was launched on October 15, 1997, from Cape Canaveral Air Force Station's Space Launch Complex 40 using a U.S. Air Force Titan IVB/Centaur rocket. The complete launcher was made up of a two-stage Titan IV booster rocket, two strap-on solid rocket engines, the Centaur upper stage, and a payload enclosure, or fairing.
+The total cost of this scientific exploration mission was about US$3.26 billion, including $1.4 billion for pre-launch development, $704 million for mission operations, $54 million for tracking and $422 million for the launch vehicle. The United States contributed $2.6 billion (80%), the ESA $500 million (15%), and the ASI $160 million (5%). However, these figures are from the press kit which was prepared in October 2000. They do not include inflation over the course of a very long
+
+[4] Cassini–Huygens
+, studying the planet and its system after entering orbit on July 1, 2004.
+The voyage to Saturn included flybys of Venus (April 1998 and July 1999), Earth (August 1999), the asteroid 2685 Masursky, and Jupiter (December 2000). The mission ended on September 15, 2017, when Cassini's trajectory took it into Saturn's upper atmosphere and it burned up in order to prevent any risk of contaminating Saturn's moons, which might have offered habitable environments to stowaway terrestrial microbes on the spacecraft. The mission was successful beyond expectations – NASA's Planetary Science Division Director, Jim Green, described Cassini–Huygens as a ""mission of firsts"" that revolutionized human understanding of the Saturn system, including its moons and rings, and our understanding of where life might be found in the Solar System.
+
+## Contents
+
+- 1 Overview 1.1 Planning and development 1.2 NASA and JPL
+- 2 Naming
+- 3 Objectives 3.1 Destinations
+- 4 History
+- 5 Spacecraft design
+- 6 Instruments 6.1 Summary 6.2 Description
+- 7 Plutonium power source
+- 8 Telemetry
+- 9 Huygens probe
+- 10 Selected events
+
+[5] Cassini–Huygens
+aming
+
+The mission consisted of two main elements: the ASI/NASA Cassini orbiter, named for the Italian astronomer Giovanni Domenico Cassini, the discoverer of Saturn's ring divisions and four of its satellites; and the ESA-developed Huygens probe, named for the Dutch astronomer, mathematician and physicist Christiaan Huygens, discoverer of Titan.
+The mission was commonly called Saturn Orbiter Titan Probe (SOTP) during gestation, both as a Mariner Mark II mission and generically.
+Cassini–Huygens was a Flagship-class mission to the outer planets. The other planetary flagships include Galileo, Voyager, and Viking.
+
+## Objectives
+
+Cassini had several objectives, including:
+- Determining the three-dimensional structure and dynamic behavior of the rings of Saturn.
+- Determining the composition of the satellite surfaces and the geological history of each object.
+- Determining the nature and origin of the dark material on Iapetus's leading hemisphere.
+- Measuring the three-dimensional structure and dynamic behavior of the magnetosphere.
+- Studying the dynamic behavior of Saturn's atmosphere at",y,
+256/0.125/5,n04,Who commanded Apollo 13?,Apollo 13 was commanded by Jim Lovell【2】.,Apollo 13 was commanded by Jim Lovell.,True,"Apollo 13's mission commander, Jim Lovell","[1] Apollo 13
+ance D. Brand, Jack Lousma and either William Pogue or Joseph Kerwin.
+For Apollo 13, flight directors were Gene Kranz, White team (the lead flight director); Glynn Lunney, Black team; Milton Windler, Maroon team and Gerry Griffin, Gold team. The CAPCOMs (the person in Mission Control, during the Apollo program an astronaut, who was responsible for voice communications with the crew) for Apollo 13 were Kerwin, Brand, Lousma, Young and Mattingly.
+
+## Mission insignia and call signs
+
+The Apollo 13 mission insignia depicts the Greek god of the Sun, Apollo, with three horses pulling his chariot across the face of the Moon, and the Earth seen in the distance. This is meant to symbolize the Apollo flights bringing the light of knowledge to all people. The mission motto, Ex luna, scientia (""From the Moon, knowledge""), appears. In choosing it, Lovell adapted the motto of his alma mater, the Naval Academy, Ex scientia, tridens (""From knowledge, sea power"").
+On the patch, the mission number appeared in Roman numerals as Apollo XIII. It did not have to be modified after Swig
+
+[2] Apollo 13
+ to specialists in a Staff Support Room (or ""back room""), who focused on specific spacecraft systems.
+Apollo 13 was to be the second H mission, meant to demonstrate precision lunar landings and explore specific sites on the Moon. With Kennedy's goal accomplished by Apollo 11, and Apollo 12 demonstrating that the astronauts could perform a precision landing, mission planners were able to focus on more than just landing safely and having astronauts minimally trained in geology gather lunar samples to take home to Earth. There was a greater role for science on Apollo 13, especially for geology, something emphasized by the mission's motto, Ex luna, scientia (From the Moon, knowledge).
+
+## Astronauts and key Mission Control personnel
+
+Apollo 13's mission commander, Jim Lovell, was 42 years old at the time of the spaceflight. He was a graduate of the United States Naval Academy and had been a naval aviator and test pilot before being selected for the second group of astronauts in 1962; he flew with Frank Borman in Gemini 7 in 1965 and Buzz Aldrin in Gemini 12 the following year before flying in Apollo 8 in 1968, the first spacecraft to orbit the Moon. At the time of Apollo 13, Lovell was
+
+[3] Apollo 13
+ knowledge, sea power"").
+On the patch, the mission number appeared in Roman numerals as Apollo XIII. It did not have to be modified after Swigert replaced Mattingly, as it is one of only two Apollo mission insignia – the other being Apollo 11 – not to include the names of the crew. It was designed by artist Lumen Martin Winter, who based it on a mural he had painted for the St. Regis Hotel in New York City. The mural was later purchased by actor Tom Hanks, who portrayed Lovell in the movie Apollo 13, and it is now in the Captain James A. Lovell Federal Health Care Center in Illinois.
+The mission's motto was in Lovell's mind when he chose the call sign Aquarius for the lunar module, taken from Aquarius, the bringer of water. Some in the media erroneously reported that the call sign was taken from a song by that name from the musical Hair. The command module's call sign, Odyssey, was chosen not only for its Homeric association but to refer to the recent film, 2001: A Space Odyssey, based on a short story by science fiction author Arthur C. Clarke. In his book, Lovell indicated he chose the name Odys
+
+[4] Apollo 13
+ forces. Jerry Bostick and other Flight Dynamics Officers (FIDOs) were anxious both to shorten the travel time and to move splashdown to the Pacific Ocean, where the main recovery forces were located. One option would shave 36 hours off the return time, but required jettisoning the SM; this would expose the CM's heat shield to space during the return journey, something for which it had not been designed. The FIDOs also proposed other solutions. After a meeting involving NASA officials and engineers, the senior individual present, Manned Spaceflight Center director Robert R. Gilruth, decided on a burn using the DPS that would save 12 hours and land Apollo 13 in the Pacific. This ""PC+2"" burn would take place two hours after pericynthion, the closest approach to the Moon. At pericynthion on April 14, the crew of Apollo 13 was 400,171 kilometers (248,655 mi) from Earth, setting the record for the furthest humans from Earth until Artemis II's lunar flyby in 2026. The record was set because the Moon was nearly at its furthest from Earth during the mission, and the capsule's free return trajectory took it farther from the Moon than the other
+
+[5] Apollo 13
+ used for a trainer for the Skylab Rescue Mission. The trainer was displayed at the Kentucky Science Center in Louisville, Kentucky. Max Ary of the Cosmosphere made a project of restoring Odyssey and it is on display at the museum in Hutchinson, Kansas.
+Apollo 13 was called a ""successful failure"" by Lovell. Mike Massimino, a Space Shuttle astronaut, stated that Apollo 13 ""showed teamwork, camaraderie and what NASA was really made of"". The response to the accident has been repeatedly called ""NASA's finest hour""; it is still viewed that way. Author Colin Burgess wrote, ""the life-or-death flight of Apollo 13 dramatically evinced the colossal risks inherent in manned spaceflight. Then with the crew safely back on Earth, public apathy set in once again.""
+William R. Compton, in his book about the Apollo Program, said of Apollo 13, ""Only a heroic effort of real-time improvisation by mission operations teams saved the crew."" Rick Houston and Milt Heflin, in their history of Mission Control, stated, ""Apollo 13 proved mission control could bring those space voyagers back home again when their lives were on the",y,
+256/0.125/5,s29,When did Hayabusa2 return its asteroid samples to Earth?,Hayabusa2 returned its asteroid samples to Earth on 5 December 2020 UTC (which corresponded to 6 December 2020 JST) when the sample‑return capsule landed in Australia【1】【4】.,The return date corresponded to 6 December 2020 JST.,True,It successfully delivered the samples back to Earth on 6 December 2020 (JST),"[1] Hayabusa2
+ m (33 ft) in diameter, exposing pristine material. The next step was the deployment on 4 June 2019 of a reflective target marker in the area near the crater to assist with navigation and descent. The touchdown and sampling took place on 11 July 2019.
+
+## Sample return
+
+The spacecraft collected and stored the samples in separate sealed containers inside the sample-return capsule (SRC), which is equipped with thermal insulation. The container is 40 cm (16 in) external diameter, 20 cm (7.9 in) in height, and a mass of about 16 kg (35 lb).
+At the end of the science phase in November 2019, Hayabusa2 used its ion engines to change orbit and return to Earth. Hours before Hayabusa2 flew past Earth in late 2020, it released the capsule, on 5 December 2020 at 05:30 UTC. The capsule was released spinning at one revolution per three seconds, and re-entered the Earth's atmosphere at 12 km/s (7.5 mi/s). Deploying a radar-reflective parachute at an altitude of about 10 km (6.2 mi), it ejected its heat shield while transmitting a position beacon signal. The sample capsule landed at the Woomera Test Range in Australia
+
+[2] Hayabusa2
+ They functioned nominally and transmitted data. The MASCOT rover deployed successfully on 3 October 2018 and operated for about 16 hours as planned.
+The first sample collection was scheduled to start in late October 2018, but the rovers encountered a landscape with large and small boulders but no surface soil for sampling. Therefore, it was decided to postpone the sample collection plans to 2019 and further evaluate various options for the landing. The first surface sample retrieval took place on 21 February 2019. On 5 April 2019, Hayabusa2 released an impactor to create an artificial crater on the asteroid surface. However, Hayabusa2 initially failed on 14 May 2019 to drop reflective markers necessary onto the surface for guiding the descent and sampling processes, but later it successfully dropped one from an altitude of 9 m (30 ft) on 4 June 2019. The sub-surface sampling took place on 11 July 2019. The spacecraft departed the asteroid on 13 November 2019 (with departure command sent at 01:05 UTC on 13 November 2019). It successfully delivered the samples back to Earth on 6 December 2020 (JST), dropping the contents by parachute in a special container at a location in southern Australia. The samples were retrieved the same day for secure transport back to the JAX
+
+[3] Hayabusa2
+ km (6.2 mi), it ejected its heat shield while transmitting a position beacon signal. The sample capsule landed at the Woomera Test Range in Australia. The total flight distance was 5.24×10^9 km (35.0 AU).
+Any volatile substances will be collected before the sealed containers are opened. The samples will be curated and analyzed at JAXA's Extraterrestrial Sample Curation Center, where international scientists can request a small portion of the samples. The spacecraft brought back a capsule containing carbon-rich asteroid fragments that scientists believe could provide clues about the ancient delivery of water and organic molecules to Earth.
+JAXA is sharing a portion of these samples with NASA. In exchange, NASA is providing JAXA a percentage of a sample from asteroid Bennu, after the agency's OSIRIS-REx spacecraft returned to Earth from the space rock on 24 September 2023.
+A November 2024 study published in Meteoritics & Planetary Science examined a sample returned from the asteroid Ryugu by the Hayabusa2 mission. Despite stringent contamination control measures, terrestrial microorganisms rapidly colonized the sample. Researchers concluded that the observed microbial growth originated from Earthly contamination during sample preparation rather than being indigenous to the asteroid
+
+[4] Hayabusa2
+Hayabusa2 (Japanese: はやぶさ2; lit. 'Peregrine falcon 2') is an asteroid sample-return mission operated by the Japanese state space agency JAXA. It is a successor to the Hayabusa mission, which returned asteroid samples for the first time in June 2010. Hayabusa2 was launched on 3 December 2014 and rendezvoused in space with near-Earth asteroid 162173 Ryugu on 27 June 2018. It surveyed the asteroid for a year and a half and took samples. It left the asteroid in November 2019 and returned the samples to Earth on 5 December 2020 UTC. Its mission was extended through at least 2028, during which it flew by the contact binary asteroid 98943 Torifune in July 2026, and has a planned flyby with the small, rapidly-spinning near-Earth asteroid 2015 BM510 in 2028.
+Hayabusa2 carries multiple science payloads for remote sensing and sampling, and four small rovers to investigate the asteroid surface and analyze the environmental and geological context of the samples collected.
+
+## Contents
+
+- 1 Mission overview
+- 2 Funding and history
+- 3 Spacecraft
+- 4 Firsts
+- 5 Science
+
+[5] Hayabusa2
+ dropping the contents by parachute in a special container at a location in southern Australia. The samples were retrieved the same day for secure transport back to the JAXA labs in Japan.
+After Hayabusa2 completed its primary mission, its mission was extended, and it continued orbiting the Sun using its remaining propellant so that it could visit more asteroids along its flight path. The probe successfully flew-by asteroid 98943 Torifune in July 2026, and it will flyby the micro-asteroid 2015 BM510 in 2028.
+
+## Spacecraft
+
+The design of Hayabusa2 is based on the first Hayabusa spacecraft, with some improvements. It has a mass of 600 kilograms (1,300 lb) including fuel, and electric power is generated by two sets of solar arrays with an output of 2.6 kW at 1 AU, and 1.4 kW at 1.4 AU. The power is stored in eleven inline-mounted 13.2 Ah lithium-ion batteries.
+The spacecraft features four solar-electric ion thrusters for propulsion called μ10, one of which is a backup. These engines use microwaves to convert xenon into plasma (ions), which are accelerated by a",y,
+256/0.125/5,s27,What regional first did the Mars Orbiter Mission achieve for India?,The Mars Orbiter Mission was India’s first interplanetary mission and made India the first Asian nation to reach Martian orbit【1】.,The Mars Orbiter Mission made India the first Asian nation to reach Martian orbit.,True,It made India the first Asian nation to reach Martian orbit.,"[1] Mars Orbiter Mission
+Mars Orbiter Mission (MOM), unofficially known as Mangalyaan (Sanskrit: Maṅgala 'Mars', Yāna 'Craft, Vehicle'), is a space probe orbiting Mars since 24 September 2014. It was launched on 5 November 2013 by the Indian Space Research Organisation (ISRO). It was India's first interplanetary mission and it made ISRO the fourth space agency to achieve Mars orbit, after Soviet space program, NASA, and the European Space Agency. It made India the first Asian nation to reach Martian orbit. It also made ISRO the first national space agency, and the second space agency overall after the European Space Agency's Mars Express in 2003, to succeed on its maiden attempt. Unlike the European mission, which launched on a Roscosmos Soyuz-FG/Fregat rocket, ISRO was the first to achieve a maiden-attempt success using an indigenously developed propulsion system.
+The Mars Orbiter Mission probe lifted off from the First Launch Pad at Satish Dhawan Space Centre (Sriharikota Range SHAR), Andhra Pradesh, using a Polar Satellite Launch Vehicle (PSLV) rocket C25 at 09:08 (
+
+[2] Mars Orbiter Mission
+ Mars mission in its first attempt; and the spacecraft is in an elliptical orbit with a high apoapsis where, with its high resolution camera, it is taking full-disk colour imagery of Mars. Very few full disk images have ever been taken in the past, mostly on approach to the planet, as most imaging is done looking straight down in mapping mode. These images will aid planetary scientists.
+An illustration of the Mars Orbiter Mission spacecraft is featured on the reverse of the ₹2,000 currency note of India.
+An image taken by the Mars Orbiter Mission spacecraft was the cover photo of the November 2016 issue of National Geographic magazine, for their story ""Mars: Race to the Red Planet"".
+
+## Follow-up mission
+
+ISRO plans to develop and launch a follow-up mission called Mars Lander Mission (MLM), also called Mars Orbiter Mission 2 (MOM 2 or Mangalyaan-2) with a greater scientific payload to Mars in 2027. The orbiter will use aerobraking to reduce apoapsis of its initial orbit and reach an altitude more suitable for scientific observation.
+
+## In popular culture
+
+- The 2019 Hindi film Mission Mangal is loosely based
+
+[3] Mars Orbiter Mission
+riharikota Range SHAR), Andhra Pradesh, using a Polar Satellite Launch Vehicle (PSLV) rocket C25 at 09:08 (UTC) on 5 November 2013. The launch window was approximately 20 days long and started on 28 October 2013. The MOM probe spent about a month in Earth orbit, where it made a series of seven apogee-raising orbital maneuver before trans-Mars injection on 30 November 2013 (UTC). After a 298-day transit to Mars, it was put into Mars orbit on 24 September 2014.
+The mission was a technology demonstrator project to develop the technologies for designing, planning, management, and operations of an interplanetary mission. It carried five scientific instruments. The spacecraft was monitored from the Spacecraft Control Centre at ISRO Telemetry, Tracking and Command Network (ISTRAC) in Bengaluru with support from the Indian Deep Space Network (IDSN) antennae at Bengaluru, Karnataka.
+On 2 October 2022, it was reported that the orbiter had irrecoverably lost communications with Earth after entering a seven-hour eclipse period in April 2022 that it was not designed to survive. The following day, ISRO released a statement that all attempts to revive
+
+[4] Mars Orbiter Mission
+ initial orbit and reach an altitude more suitable for scientific observation.
+
+## In popular culture
+
+- The 2019 Hindi film Mission Mangal is loosely based on India's mission to Mars.
+- A web series called Mission Over Mars is loosely based on India's Mars mission.
+- Space MOMs, released online in 2019, is based on India's Mars mission.
+- Mission Mars: Keep Walking India is a short film released in 2018 based on India's Mars mission.
+
+
+[5] Mars Orbiter Mission
+ outer space
+The mission would also provide multiple opportunities to observe the Martian moon Phobos and also offer an opportunity to identify and re-estimate the orbits of asteroids seen during the Martian Transfer Trajectory. The spacecraft also provided the first views ever of the far side of Martian Moon Deimos.
+
+## Studies
+
+In May–June 2015 Indian scientists got an opportunity to study the Solar Corona during the Mars conjunction when earth and Mars are on the opposite sides of the sun. During this period the S band waves emitted by MOM were transmitted through the Solar Corona that extends millions of kms into space. This event helped scientists study the Solar surface and regions where temperature changed abruptly.
+
+## Spacecraft design
+
+- Mass: The lift-off mass was 1,337.2 kg (2,948 lb), including 852 kg (1,878 lb) of propellant.
+- Bus: The spacecraft's bus is a modified I-1 K structure and propulsion hardware configuration, similar to Chandrayaan-1, India's lunar orbiter that operated from 2008 to 2009, with specific improvements and upgrades needed for a Mars mission. The satellite structure is constructed of an aluminium and composite fibre reinforced plastic",y,
