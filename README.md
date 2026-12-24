@@ -124,7 +124,7 @@ agreement, Cohen's kappa and every disagreement. `--kind grades` does the same f
 python -m rageval failures results/main --config 512/0.125/5   # failure examples by category
 ```
 
-Then fill in `writeup/TEMPLATE.md` (one page: setup, results table, judge agreement, 3–5 failures).
+Then fill in `writeup/WRITEUP.md` (one page: setup, results table, judge agreement, 3–5 failures).
 
 ## How it works
 
@@ -169,7 +169,7 @@ rageval/
   evidence.py metrics.py judge.py prompts.py
   sweep.py handcheck.py failures.py __main__.py
 tests/                   offline tests (hashing embedder + mock LLM)
-writeup/TEMPLATE.md
+writeup/WRITEUP.md
 ```
 
 Wikipedia text is CC BY-SA 4.0; cite the article revisions from the manifest if you publish results.
