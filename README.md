@@ -2,7 +2,7 @@
 
 **Results:** [one-page write-up](writeup/WRITEUP.md) · [full tables](results/final/summary.md)
 
-The published run used `--judge gemini:gemini-flash-lite-latest` and covers 99 of the 280 planned answers because of free-tier limits. Claude wrote the code and test questions.
+The published run used `--judge gemini:gemini-flash-lite-latest` and covers 99 of the 280 planned answers because of free-tier limits.
 
 A small, reproducible experiment: how do **chunk size** and **top-k** affect retrieval quality and
 the correctness and faithfulness of RAG answers? Everything here is free: open-source code, Wikipedia
